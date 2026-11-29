@@ -1,0 +1,575 @@
+{
+ "stamp": {
+  "run": "Sun 29 Nov 2026 (Sydney)",
+  "rule": "Sun 15 Nov 2026 evening: fund fee charged from each trade day (price = gross holdings' value); distributions wait in the Treasury-bill ETF at its 0.15% fee; haircut 0.5%; rounded down to $5,000",
+  "engine": "keel/final_report/numbers"
+ },
+ "house": {
+  "futures": 200000,
+  "label": "house model, 200,000 paths, seed 2033",
+  "announced": {
+   "P_exactly_95k_to_115k": 0.05421,
+   "P_top_at_least_115k": 0.572215,
+   "P_top_below_95k": 0.031295,
+   "P_bottom_at_least_95k": 0.590225,
+   "P_one_figure_range": 0.001525,
+   "bottom_p5_p50_p95": [
+    80000.0,
+    95000.0,
+    115000.0
+   ],
+   "top_p5_p50_p95": [
+    95000.0,
+    115000.0,
+    140000.0
+   ],
+   "width_p5_p50_p95": [
+    10000.0,
+    20000.0,
+    35000.0
+   ]
+  },
+  "confidence": {
+   "forwards": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0050": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0050": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0075": {
+    "P_contribution_inside_range": 0.99997,
+    "P_contribution_equals_top": 0.941615,
+    "P_below_bottom": 3e-05,
+    "largest_gap_below_bottom": 123.00072320501204,
+    "P_below_top_but_inside": 0.058355,
+    "largest_gap_below_top": 447.1121801183035,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0075": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0100": {
+    "P_contribution_inside_range": 0.999955,
+    "P_contribution_equals_top": 0.881965,
+    "P_below_bottom": 4.5e-05,
+    "largest_gap_below_bottom": 336.79669115663273,
+    "P_below_top_but_inside": 0.11799,
+    "largest_gap_below_top": 899.3864567427081,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0100": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0200": {
+    "P_contribution_inside_range": 0.999855,
+    "P_contribution_equals_top": 0.64244,
+    "P_below_bottom": 0.000145,
+    "largest_gap_below_bottom": 1191.98056296313,
+    "P_below_top_but_inside": 0.357415,
+    "largest_gap_below_top": 2754.310919819516,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0200": {
+    "P_contribution_inside_range": 0.999995,
+    "P_contribution_equals_top": 0.999965,
+    "P_below_bottom": 5e-06,
+    "largest_gap_below_bottom": 64.97031867512123,
+    "P_below_top_but_inside": 3e-05,
+    "largest_gap_below_top": 273.4704428900295,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   }
+  },
+  "contribution_today": {
+   "P_at_least_95k": 0.968705,
+   "P_at_least_115k": 0.572215,
+   "P_payout_below_95k": 0.014585,
+   "p5_p50_p95": [
+    95000.0,
+    115000.0,
+    140000.0
+   ]
+  },
+  "wealth_vs_contribution": {
+   "facility_wealth_p5_p50_p95": [
+    112375.3848435362,
+    144499.27036632036,
+    186194.06488335287
+   ],
+   "contribution_p5_p50_p95": [
+    95000.0,
+    115000.0,
+    140000.0
+   ],
+   "laura_keeps_p5_p50_p95": [
+    16176.365555886608,
+    28623.812442236784,
+    49900.64681570996
+   ],
+   "share_contributed_p5_p50_p95": [
+    0.7190689997909777,
+    0.8015344189116569,
+    0.8633115615014666
+   ],
+   "funds_pay_p5_p50_p95": [
+    100477.27562303956,
+    123036.0983010684,
+    151052.70783922652
+   ],
+   "above_top_joins_flexibility_p5_p50_p95": [
+    4648.9538888535035,
+    7974.821603130491,
+    11572.652111567912
+   ]
+  }
+ },
+ "history": {
+  "futures": 1770,
+  "label": "US stock history, 1,770 windows since 1871, rates at today's forwards",
+  "announced": {
+   "P_exactly_95k_to_115k": 0.3644067796610169,
+   "P_top_at_least_115k": 0.7423728813559322,
+   "P_top_below_95k": 0.0,
+   "P_bottom_at_least_95k": 1.0,
+   "P_one_figure_range": 0.0,
+   "bottom_p5_p50_p95": [
+    95000.0,
+    95000.0,
+    95000.0
+   ],
+   "top_p5_p50_p95": [
+    110000.0,
+    115000.0,
+    125000.0
+   ],
+   "width_p5_p50_p95": [
+    15000.0,
+    20000.0,
+    30000.0
+   ]
+  },
+  "confidence": {
+   "forwards": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "zero": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "zero_less_0.0050": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "forwards_less_0.0050": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "zero_less_0.0075": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.940677966101695,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.059322033898305086,
+    "largest_gap_below_top": 325.28053946755244,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "forwards_less_0.0075": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "zero_less_0.0100": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.8807909604519774,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.1192090395480226,
+    "largest_gap_below_top": 651.9171124160057,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "forwards_less_0.0100": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   },
+   "zero_less_0.0200": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.6367231638418078,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.3632768361581921,
+    "largest_gap_below_top": 1958.463404209775,
+    "contribution_p5_p50_p95": [
+     109031.1667981029,
+     115000.0,
+     125000.0
+    ]
+   },
+   "forwards_less_0.0200": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     110000.0,
+     115000.0,
+     125000.0
+    ]
+   }
+  },
+  "contribution_today": {
+   "P_at_least_95k": 1.0,
+   "P_at_least_115k": 0.7423728813559322,
+   "P_payout_below_95k": 0.0,
+   "p5_p50_p95": [
+    110000.0,
+    115000.0,
+    125000.0
+   ]
+  },
+  "wealth_vs_contribution": {
+   "facility_wealth_p5_p50_p95": [
+    130511.76179331646,
+    146896.8639892309,
+    172488.35787539996
+   ],
+   "contribution_p5_p50_p95": [
+    110000.0,
+    115000.0,
+    125000.0
+   ],
+   "laura_keeps_p5_p50_p95": [
+    20386.993166325432,
+    31308.093258714493,
+    48615.847692887626
+   ],
+   "share_contributed_p5_p50_p95": [
+    0.7160461069179473,
+    0.7882217682253159,
+    0.8475231547261944
+   ],
+   "funds_pay_p5_p50_p95": [
+    115862.751765534,
+    123827.0916514138,
+    135668.74728668292
+   ],
+   "above_top_joins_flexibility_p5_p50_p95": [
+    5648.967300396864,
+    7903.519965443367,
+    10136.00929801043
+   ]
+  }
+ },
+ "joint": {
+  "futures": 585,
+  "label": "joint replay, 585 windows (Jan 1962 to Sep 2010 starts), each on its own rates",
+  "announced": {
+   "P_exactly_95k_to_115k": 0.07008547008547009,
+   "P_top_at_least_115k": 0.6068376068376068,
+   "P_top_below_95k": 0.03247863247863248,
+   "P_bottom_at_least_95k": 0.6017094017094017,
+   "P_one_figure_range": 0.0,
+   "bottom_p5_p50_p95": [
+    80000.0,
+    95000.0,
+    115000.0
+   ],
+   "top_p5_p50_p95": [
+    95000.0,
+    115000.0,
+    140000.0
+   ],
+   "width_p5_p50_p95": [
+    10000.0,
+    20000.0,
+    35000.0
+   ]
+  },
+  "confidence": {
+   "forwards": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0050": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0050": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0075": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.9572649572649573,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.042735042735042736,
+    "largest_gap_below_top": 329.5089991169516,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0075": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0100": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.8991452991452992,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.10085470085470086,
+    "largest_gap_below_top": 744.2961301015457,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0100": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 1.0,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.0,
+    "largest_gap_below_top": 0.0,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "zero_less_0.0200": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.6427350427350427,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.3572649572649573,
+    "largest_gap_below_top": 2403.444654039922,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   },
+   "forwards_less_0.0200": {
+    "P_contribution_inside_range": 1.0,
+    "P_contribution_equals_top": 0.9880341880341881,
+    "P_below_bottom": 0.0,
+    "largest_gap_below_bottom": 0.0,
+    "P_below_top_but_inside": 0.011965811965811967,
+    "largest_gap_below_top": 917.8106890845957,
+    "contribution_p5_p50_p95": [
+     95000.0,
+     115000.0,
+     140000.0
+    ]
+   }
+  },
+  "contribution_today": {
+   "P_at_least_95k": 0.9675213675213675,
+   "P_at_least_115k": 0.6068376068376068,
+   "P_payout_below_95k": 0.020512820512820513,
+   "p5_p50_p95": [
+    95000.0,
+    115000.0,
+    140000.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "stamp": {
+  "run": "Sun 29 Nov 2026 (Sydney)",
+  "design": "Ten rungs as written plus a pooled backstop, sufficient without reinvestment after a 0.15% a year fee on all waiting money (Tue 10 Nov call, afternoon) and with every iBond fund flow 0.5% smaller (Tue 17 Nov evening, PAY_MARGIN)",
+  "valued": "1 Jan 2033, before the payment"
+ },
+ "forwards": {
+  "rows": [
+   {
+    "payment": 2033,
+    "holding": "IBTM",
+    "identifier": "IBTM",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 37907.61602562171,
+    "cost_jan2027_money": 37907.61602562171,
+    "matures_or_ends": "2032-12-15",
+    "position_value": 0.0,
+    "cash_received": 50000.0
+   },
+   {
+    "payment": 2034,
+    "holding": "IBTO",
+    "identifier": "IBTO",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 36065.4384990294,
+    "cost_jan2027_money": 36065.4384990294,
+    "matures_or_ends": "2033-12-15",
+    "position_value": 35972.97551234306,
+    "cash_received": 11572.393003775735
+   },
+   {
+    "payment": 2035,
+    "holding": "IBTP",
+    "identifier": "IBTP",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 34299.815917269785,
+    "cost_jan2027_money": 34299.815917269785,
+    "matures_or_ends": "2034-12-15",
+    "position_value": 34543.10932411461,
+    "cash_received": 10652.26508863163
+   },
+   {
+    "payment": 2036,
+    "holding": "IBTQ",
+    "identifier": "IBTQ",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 32587.82450412224,
+    "cost_jan2027_money": 32587.82450412224,
+    "matures_or_ends": "2035-12-15",
+    "position_value": 32642.68906576034,
+    "cash_received": 10276.770800574868
+   },
+   {
+    "payment": 2036,
+    "holding": "IBTQ",
+    "identifier": "IBTQ",
+    "role": "extra Treasuries",
+    "type": "iBond ETF",
+    "units_or_face": 1022.956437321901,
+    "cost_jan2027_money": 1022.956437321901,
+    "matures_or_ends": "2035-12-15",
+    "position_value": 1024.6786773720596,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2037,
+    "holding": "IBTR",
+    "identifier": "IBTR",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 30921.93355677832,
+    "cost_jan2027_money": 30921.93355677832,
+    "matures_or_ends": "2036-12-15",
+    "position_value": 30570.358303800604,
+    "cash_received": 10137.978876429885
+   },
+   {
+    "payment": 2037,
+    "holding": "IBTR",
+    "identifier": "IBTR",
+    "role": "extra Treasuries",
+    "type": "iBond ETF",
+    "units_or_face": 4341.62626084445,
+    "cost_jan2027_money": 4341.62626084445,
+    "matures_or_ends": "2036-12-15",
+    "position_value": 4292.262971573153,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2038,
+    "holding": "4.750% T-bond 15 Feb 2037",
+    "identifier": "912810PT9",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 28930.490068769035,
+    "cost_jan2027_money": 29136.416810807874,
+    "matures_or_ends": "2037-02-15",
+    "position_value": 28961.62787618069,
+    "cash_received": 9600.031380760118
+   },
+   {
+    "payment": 2038,
+    "holding": "4.750% T-bond 15 Feb 2037",
+    "identifier": "912810PT9",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 5602.93017069332,
+    "cost_jan2027_money": 5642.811733472913,
+    "matures_or_ends": "2037-02-15",
+    "position_value": 5608.960589126651,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2039,
+    "holding": "4.500% T-bond 15 May 2038",
+    "identifier": "912810PX0",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 28482.92083840011,
+    "cost_jan2027_money": 27567.36867386037,
+    "matures_or_ends": "2038-05-15",
+    "position_value": 27633.562391156865,
+    "cash_received": 8851.482572146304
+   },
+   {
+    "payment": 2039,
+    "holding": "4.500% T-bond 15 May 2038",
+    "identifier": "912810PX0",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 6003.15992124634,
+    "cost_jan2027_money": 5810.194947915184,
+    "matures_or_ends": "2038-05-15",
+    "position_value": 5824.146167067431,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2040,
+    "holding": "4.375% T-bond 15 Nov 2039",
+    "identifier": "912810QD3",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 27536.11609172781,
+    "cost_jan2027_money": 26050.676303684155,
+    "matures_or_ends": "2039-11-15",
+    "position_value": 26158.1749912235,
+    "cash_received": 8319.547837854774
+   },
+   {
+    "payment": 2040,
+    "holding": "4.375% T-bond 15 Nov 2039",
+    "identifier": "912810QD3",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 6151.624969265078,
+    "cost_jan2027_money": 5819.774665466632,
+    "matures_or_ends": "2039-11-15",
+    "position_value": 5843.7900933587625,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2041,
+    "holding": "4.250% T-bond 15 Nov 2040",
+    "identifier": "912810QL5",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 26549.748147603892,
+    "cost_jan2027_money": 24581.746181626884,
+    "matures_or_ends": "2040-11-15",
+    "position_value": 24741.26578508145,
+    "cash_received": 7792.34760848047
+   },
+   {
+    "payment": 2041,
+    "holding": "4.250% T-bond 15 Nov 2040",
+    "identifier": "912810QL5",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 7284.096975281305,
+    "cost_jan2027_money": 6744.162769953842,
+    "matures_or_ends": "2040-11-15",
+    "position_value": 6787.9280160330745,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2042,
+    "holding": "3.125% T-bond 15 Nov 2041",
+    "identifier": "912810QT8",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 29020.73529735093,
+    "cost_jan2027_money": 23167.92510778908,
+    "matures_or_ends": "2041-11-15",
+    "position_value": 24399.512097493352,
+    "cash_received": 6262.92795126001
+   },
+   {
+    "payment": 2042,
+    "holding": "3.125% T-bond 15 Nov 2041",
+    "identifier": "912810QT8",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 7304.174748159378,
+    "cost_jan2027_money": 5831.091866063353,
+    "matures_or_ends": "2041-11-15",
+    "position_value": 6141.067698797706,
+    "cash_received": 0.0
+   }
+  ],
+  "pooled_cash": 11043.614256769497,
+  "total": 445655.46893716656,
+  "by_part": {
+   "IBTM payout and distributions, cash for the 2033 payment": {
+    "value": 50000.0,
+    "share": 0.11219429241885856
+   },
+   "iBond funds IBTO-IBTR, positions still held": {
+    "value": 139046.07385496382,
+    "share": 0.31200351739556026
+   },
+   "Treasury bonds, positions still held (incl. accrued coupon)": {
+    "value": 162100.0357055195,
+    "share": 0.36373397614104935
+   },
+   "Cash from coupons and distributions of IBTO-IBTR and the five bonds' own rungs, 2027-2032": {
+    "value": 83465.7451199138,
+    "share": 0.1872876042988305
+   },
+   "Cash from the extra Treasuries' coupons and distributions, 2027-2032": {
+    "value": 11043.614256769497,
+    "share": 0.024780609745701444
+   }
+  },
+  "own_rungs_total": 399089.0204670683,
+  "extra_treasuries_total": 46566.44847009834
+ },
+ "figure1_fee_basis": {
+  "rows": [
+   {
+    "payment": 2033,
+    "holding": "IBTM",
+    "identifier": "IBTM",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 37907.61602562171,
+    "cost_jan2027_money": 37907.61602562171,
+    "matures_or_ends": "2032-12-15",
+    "position_value": 0.0,
+    "cash_received": 47337.65122112597
+   },
+   {
+    "payment": 2034,
+    "holding": "IBTO",
+    "identifier": "IBTO",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 36065.4384990294,
+    "cost_jan2027_money": 36065.4384990294,
+    "matures_or_ends": "2033-12-15",
+    "position_value": 34991.89216022972,
+    "cash_received": 10036.031698878378
+   },
+   {
+    "payment": 2035,
+    "holding": "IBTP",
+    "identifier": "IBTP",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 34299.815917269785,
+    "cost_jan2027_money": 34299.815917269785,
+    "matures_or_ends": "2034-12-15",
+    "position_value": 33790.86004610155,
+    "cash_received": 9055.2203642904
+   },
+   {
+    "payment": 2036,
+    "holding": "IBTQ",
+    "identifier": "IBTQ",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 32587.82450412224,
+    "cost_jan2027_money": 32587.82450412224,
+    "matures_or_ends": "2035-12-15",
+    "position_value": 31951.259123731852,
+    "cash_received": 8736.022194173976
+   },
+   {
+    "payment": 2036,
+    "holding": "IBTQ",
+    "identifier": "IBTQ",
+    "role": "extra Treasuries",
+    "type": "iBond ETF",
+    "units_or_face": 1022.956437321901,
+    "cost_jan2027_money": 1022.956437321901,
+    "matures_or_ends": "2035-12-15",
+    "position_value": 1002.974168988394,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2037,
+    "holding": "IBTR",
+    "identifier": "IBTR",
+    "role": "own rung",
+    "type": "iBond ETF",
+    "units_or_face": 30921.93355677832,
+    "cost_jan2027_money": 30921.93355677832,
+    "matures_or_ends": "2036-12-15",
+    "position_value": 29695.131636703816,
+    "cash_received": 8756.51983260175
+   },
+   {
+    "payment": 2037,
+    "holding": "IBTR",
+    "identifier": "IBTR",
+    "role": "extra Treasuries",
+    "type": "iBond ETF",
+    "units_or_face": 4341.62626084445,
+    "cost_jan2027_money": 4341.62626084445,
+    "matures_or_ends": "2036-12-15",
+    "position_value": 4169.3758605494695,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2038,
+    "holding": "4.750% T-bond 15 Feb 2037",
+    "identifier": "912810PT9",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 28930.490068769035,
+    "cost_jan2027_money": 29136.416810807874,
+    "matures_or_ends": "2037-02-15",
+    "position_value": 28961.62787618069,
+    "cash_received": 8206.598953043998
+   },
+   {
+    "payment": 2038,
+    "holding": "4.750% T-bond 15 Feb 2037",
+    "identifier": "912810PT9",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 5602.93017069332,
+    "cost_jan2027_money": 5642.811733472913,
+    "matures_or_ends": "2037-02-15",
+    "position_value": 5608.960589126651,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2039,
+    "holding": "4.500% T-bond 15 May 2038",
+    "identifier": "912810PX0",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 28482.92083840011,
+    "cost_jan2027_money": 27567.36867386037,
+    "matures_or_ends": "2038-05-15",
+    "position_value": 27633.562391156865,
+    "cash_received": 7657.24524258193
+   },
+   {
+    "payment": 2039,
+    "holding": "4.500% T-bond 15 May 2038",
+    "identifier": "912810PX0",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 6003.15992124634,
+    "cost_jan2027_money": 5810.194947915184,
+    "matures_or_ends": "2038-05-15",
+    "position_value": 5824.146167067431,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2040,
+    "holding": "4.375% T-bond 15 Nov 2039",
+    "identifier": "912810QD3",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 27536.11609172781,
+    "cost_jan2027_money": 26050.676303684155,
+    "matures_or_ends": "2039-11-15",
+    "position_value": 26158.1749912235,
+    "cash_received": 7197.07886024783
+   },
+   {
+    "payment": 2040,
+    "holding": "4.375% T-bond 15 Nov 2039",
+    "identifier": "912810QD3",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 6151.624969265078,
+    "cost_jan2027_money": 5819.774665466632,
+    "matures_or_ends": "2039-11-15",
+    "position_value": 5843.7900933587625,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2041,
+    "holding": "4.250% T-bond 15 Nov 2040",
+    "identifier": "912810QL5",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 26549.748147603892,
+    "cost_jan2027_money": 24581.746181626884,
+    "matures_or_ends": "2040-11-15",
+    "position_value": 24741.26578508145,
+    "cash_received": 6741.008205940974
+   },
+   {
+    "payment": 2041,
+    "holding": "4.250% T-bond 15 Nov 2040",
+    "identifier": "912810QL5",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 7284.096975281305,
+    "cost_jan2027_money": 6744.162769953842,
+    "matures_or_ends": "2040-11-15",
+    "position_value": 6787.9280160330745,
+    "cash_received": 0.0
+   },
+   {
+    "payment": 2042,
+    "holding": "3.125% T-bond 15 Nov 2041",
+    "identifier": "912810QT8",
+    "role": "own rung",
+    "type": "Treasury bond",
+    "units_or_face": 29020.73529735093,
+    "cost_jan2027_money": 23167.92510778908,
+    "matures_or_ends": "2041-11-15",
+    "position_value": 24399.512097493352,
+    "cash_received": 5417.9370369353355
+   },
+   {
+    "payment": 2042,
+    "holding": "3.125% T-bond 15 Nov 2041",
+    "identifier": "912810QT8",
+    "role": "extra Treasuries",
+    "type": "Treasury bond",
+    "units_or_face": 7304.174748159378,
+    "cost_jan2027_money": 5831.091866063353,
+    "matures_or_ends": "2041-11-15",
+    "position_value": 6141.067698797706,
+    "cash_received": 0.0
+   }
+  ],
+  "pooled_cash": 9527.84002684878,
+  "total": 426370.68233849364,
+  "by_part": {
+   "IBTM payout and distributions, cash for the 2033 payment": {
+    "value": 47337.65122112597,
+    "share": 0.11102463931501001
+   },
+   "iBond funds IBTO-IBTR, positions still held": {
+    "value": 135601.4929963048,
+    "share": 0.3180366254372326
+   },
+   "Treasury bonds, positions still held (incl. accrued coupon)": {
+    "value": 162100.0357055195,
+    "share": 0.38018569854863765
+   },
+   "Cash from coupons and distributions of IBTO-IBTR and the five bonds' own rungs, 2027-2032": {
+    "value": 71803.66238869457,
+    "share": 0.16840665965792176
+   },
+   "Cash from the extra Treasuries' coupons and distributions, 2027-2032": {
+    "value": 9527.84002684878,
+    "share": 0.02234637704119786
+   }
+  },
+  "own_rungs_total": 381464.5997177234,
+  "extra_treasuries_total": 44906.08262077027
+ },
+ "checks": {
+  "register_total_1jan2033": 445655.4689371666,
+  "this_total": 445655.46893716656,
+  "register_own_rungs": 399089.0204670683,
+  "this_own_rungs": 399089.0204670683,
+  "register_extra": 46566.44847009833,
+  "this_extra": 46566.44847009834,
+  "register_fee_basis_total": 426370.6823384936,
+  "this_fee_basis_total": 426370.68233849364,
+  "register_by_type": {
+   "cash (short Treasury ETF)": {
+    "value": 50000.0,
+    "share": 0.11219429241885855
+   },
+   "iBond ETF": {
+    "value": 181685.4816243759,
+    "share": 0.4076814810725276
+   },
+   "Treasury bond": {
+    "value": 202926.3730560212,
+    "share": 0.4553436167629124
+   },
+   "Treasury ETF": {
+    "value": 11043.614256769497,
+    "share": 0.02478060974570144
+   }
+  },
+  "table2_own": 442929.5708166555,
+  "table2_extra": 57070.42918334449,
+  "forward_value_of_ten_payments_1jan2033": 399089.02046706824,
+  "left_after_2042_at_forwards": 75934.02285672241,
+  "reserve_over_payments": 1.1166818581368134
+ }
+}
