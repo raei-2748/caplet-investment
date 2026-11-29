@@ -1,0 +1,1743 @@
+{
+ "stamp": {
+  "run": "Sun 29 Nov 2026 (Sydney)",
+  "curve": "6 Nov 2026 close",
+  "engine": "keel/final_report/numbers",
+  "path": "central: VT 7.5% a year; rates at forwards of the (shifted) curve after the fall"
+ },
+ "A_fall_before_jan2027": {
+  "fall_0bp_deposit_150000": {
+   "ten_cost_jan2027": 302286.7615805898,
+   "extra_treasuries_cost_jan2027": 35212.61868103828,
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 75934.02285672241
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 110838.03193015669,
+    "floor_money": 81244.27740480486,
+    "most_binds": false,
+    "vt_bought": 29593.754525351833,
+    "floor_pays": 102365.47319642748,
+    "moved_pays": 20137.661626131423,
+    "bottom_raw": 97605.07604520187,
+    "bottom": 95000.0,
+    "top_raw": 117142.44956602114,
+    "top": 115000.0,
+    "funds_pay": 122503.1348225589,
+    "contribution": 115000.0,
+    "excess": 7503.134822558903,
+    "half_kept": 21179.178869581778,
+    "flexibility": 28682.313692140684
+   }
+  },
+  "fall_0bp_deposit_112500": {
+   "ten_cost_jan2027": 302286.7615805898,
+   "extra_treasuries_cost_jan2027": 35212.61868103828,
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 75934.02285672241
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 73338.03193015669,
+    "floor_money": 56251.0,
+    "most_binds": true,
+    "vt_bought": 17087.031930156692,
+    "floor_pays": 70874.6562429479,
+    "moved_pays": 11627.21231973549,
+    "bottom_raw": 67578.70594703504,
+    "bottom": 65000.0,
+    "top_raw": 78859.32006768175,
+    "top": 75000.0,
+    "funds_pay": 82501.86856268339,
+    "contribution": 75000.0,
+    "excess": 7501.86856268339,
+    "half_kept": 12228.570230554122,
+    "flexibility": 19730.43879323751
+   }
+  },
+  "fall_0bp_deposit_75000": {
+   "ten_cost_jan2027": 302286.7615805898,
+   "extra_treasuries_cost_jan2027": 35212.61868103828,
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 75934.02285672241
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 35838.0319301567,
+    "floor_money": 35838.0319301567,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 45154.898463558806,
+    "moved_pays": 0.0,
+    "bottom_raw": 43055.01807129673,
+    "bottom": 40000.0,
+    "top_raw": 43055.01807129673,
+    "top": 40000.0,
+    "funds_pay": 45154.898463558806,
+    "contribution": 40000.0,
+    "excess": 5154.898463558806,
+    "half_kept": 0.0,
+    "flexibility": 5154.898463558806
+   }
+  },
+  "fall_0bp_deposit_0": {
+   "ten_cost_jan2027": 302286.7615805898,
+   "extra_treasuries_cost_jan2027": 35212.61868103828,
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2027": 2286.7615805898095,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 3016.2297452894345,
+     "short_by_year": {
+      "2033": 3016.2297452894345
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 7.275957614183426e-12
+    },
+    "zero": {
+     "short_total": 57455.45735757391,
+     "short_by_year": {
+      "2033": 5447.577424593139,
+      "2034": 3179.73050637744,
+      "2035": 3755.909446315265,
+      "2036": 4451.496468660538,
+      "2037": 5371.483256777676,
+      "2038": 6640.428009432406,
+      "2039": 6777.167627727838,
+      "2040": 6802.7178811019985,
+      "2041": 7653.151704571792,
+      "2042": 7375.79503201582
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 59911.7756938819,
+     "short_by_year": {
+      "2033": 5740.383545517063,
+      "2034": 3502.9046547166945,
+      "2035": 4088.8910256313975,
+      "2036": 4795.964086367188,
+      "2037": 5731.717081726347,
+      "2038": 6804.957410342227,
+      "2039": 6938.913369312293,
+      "2040": 6956.9404219161515,
+      "2041": 7820.21383828378,
+      "2042": 7530.890260068758
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   }
+  },
+  "fall_50bp_deposit_150000": {
+   "ten_cost_jan2027": 317742.31194609235,
+   "extra_treasuries_cost_jan2027": 32726.669995922297,
+   "completion_ladder_jan2028": 18438.418034765604,
+   "completion_standard_jan2028": 52449.09398861377,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 65480.53515285616
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2593.9496915338605
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 97550.90601138622,
+    "floor_money": 75001.0,
+    "most_binds": true,
+    "vt_bought": 22549.90601138622,
+    "floor_pays": 92228.55232697354,
+    "moved_pays": 15197.723457400894,
+    "bottom_raw": 88293.80609061291,
+    "bottom": 85000.0,
+    "top_raw": 103073.83069900078,
+    "top": 100000.0,
+    "funds_pay": 107426.27578437443,
+    "contribution": 100000.0,
+    "excess": 7426.275784374433,
+    "half_kept": 16138.15146362299,
+    "flexibility": 23564.427247997417
+   }
+  },
+  "fall_50bp_deposit_112500": {
+   "ten_cost_jan2027": 317742.31194609235,
+   "extra_treasuries_cost_jan2027": 32726.669995922297,
+   "completion_ladder_jan2028": 18438.418034765604,
+   "completion_standard_jan2028": 52449.09398861377,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 65480.53515285616
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2593.9496915338605
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 60050.90601138623,
+    "floor_money": 56251.0,
+    "most_binds": true,
+    "vt_bought": 3799.906011386229,
+    "floor_pays": 69171.72166963892,
+    "moved_pays": 2560.9827684427264,
+    "bottom_raw": 66220.64887672254,
+    "bottom": 65000.0,
+    "top_raw": 68711.24481665644,
+    "top": 65000.0,
+    "funds_pay": 71732.70443808165,
+    "contribution": 65000.0,
+    "excess": 6732.7044380816515,
+    "half_kept": 2719.4551821332716,
+    "flexibility": 9452.159620214923
+   }
+  },
+  "fall_50bp_deposit_75000": {
+   "ten_cost_jan2027": 317742.31194609235,
+   "extra_treasuries_cost_jan2027": 32726.669995922297,
+   "completion_ladder_jan2028": 18438.418034765604,
+   "completion_standard_jan2028": 52449.09398861377,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 65480.53515285616
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2593.9496915338605
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 22550.90601138623,
+    "floor_money": 22550.90601138623,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 27730.795790613418,
+    "moved_pays": 0.0,
+    "bottom_raw": 26547.716997599666,
+    "bottom": 25000.0,
+    "top_raw": 26547.716997599666,
+    "top": 25000.0,
+    "funds_pay": 27730.795790613418,
+    "contribution": 25000.0,
+    "excess": 2730.795790613418,
+    "half_kept": 0.0,
+    "flexibility": 2730.795790613418
+   }
+  },
+  "fall_50bp_deposit_0": {
+   "ten_cost_jan2027": 317742.31194609235,
+   "extra_treasuries_cost_jan2027": 32726.669995922297,
+   "completion_ladder_jan2028": 18438.418034765604,
+   "completion_standard_jan2028": 52449.09398861377,
+   "ladder_unbought_jan2027": 17742.311946092348,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 22721.91944534381,
+     "short_by_year": {
+      "2033": 22721.91944534381
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 7.275957614183426e-12
+    },
+    "zero": {
+     "short_total": 69981.13039665006,
+     "short_by_year": {
+      "2033": 23931.589529030185,
+      "2034": 2731.1031373917212,
+      "2035": 3201.4670312517774,
+      "2036": 3793.9927870801403,
+      "2037": 4610.867829235845,
+      "2038": 5990.163873932295,
+      "2039": 6108.517697241485,
+      "2040": 6110.509684220386,
+      "2041": 6881.282175849265,
+      "2042": 6621.6366514169495
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 72322.84815622927,
+     "short_by_year": {
+      "2033": 24101.05056519875,
+      "2034": 3053.2937056540613,
+      "2035": 3533.0754833766405,
+      "2036": 4137.098381333482,
+      "2037": 4970.3347233629975,
+      "2038": 6157.16072467465,
+      "2039": 6272.765618181875,
+      "2040": 6267.203540396513,
+      "2041": 7051.389404429137,
+      "2042": 6779.476009621161
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   }
+  },
+  "fall_100bp_deposit_150000": {
+   "ten_cost_jan2027": 334092.3859720648,
+   "extra_treasuries_cost_jan2027": 30084.583453269286,
+   "completion_ladder_jan2028": 35256.455337936524,
+   "completion_standard_jan2028": 66368.2635214332,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 55844.158209013316
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2581.3588565131868
+    },
+    "standard": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 83631.7364785668,
+    "floor_money": 75001.0,
+    "most_binds": true,
+    "vt_bought": 8630.736478566803,
+    "floor_pays": 90007.25722054814,
+    "moved_pays": 5760.983186863518,
+    "bottom_raw": 86516.80127894905,
+    "bottom": 85000.0,
+    "top_raw": 92132.9919495591,
+    "top": 90000.0,
+    "funds_pay": 95768.24040741166,
+    "contribution": 90000.0,
+    "excess": 5768.240407411664,
+    "half_kept": 6176.705679544644,
+    "flexibility": 11944.946086956304
+   }
+  },
+  "fall_100bp_deposit_112500": {
+   "ten_cost_jan2027": 334092.3859720648,
+   "extra_treasuries_cost_jan2027": 30084.583453269286,
+   "completion_ladder_jan2028": 35256.455337936524,
+   "completion_standard_jan2028": 66368.2635214332,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 55844.158209013316
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2581.3588565131868
+    },
+    "standard": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 46131.7364785668,
+    "floor_money": 46131.7364785668,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 55361.80945929929,
+    "moved_pays": 0.0,
+    "bottom_raw": 53214.89416899786,
+    "bottom": 50000.0,
+    "top_raw": 53214.89416899786,
+    "top": 50000.0,
+    "funds_pay": 55361.80945929929,
+    "contribution": 50000.0,
+    "excess": 5361.809459299293,
+    "half_kept": 0.0,
+    "flexibility": 5361.809459299293
+   }
+  },
+  "fall_100bp_deposit_75000": {
+   "ten_cost_jan2027": 334092.3859720648,
+   "extra_treasuries_cost_jan2027": 30084.583453269286,
+   "completion_ladder_jan2028": 35256.455337936524,
+   "completion_standard_jan2028": 66368.2635214332,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 55844.158209013316
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2581.3588565131868
+    },
+    "standard": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 8631.736478566803,
+    "floor_money": 8631.736478566803,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 10358.78088940615,
+    "moved_pays": 0.0,
+    "bottom_raw": 9957.070300508254,
+    "bottom": 5000.0,
+    "top_raw": 9957.070300508254,
+    "top": 5000.0,
+    "funds_pay": 10358.78088940615,
+    "contribution": 5000.0,
+    "excess": 5358.780889406151,
+    "half_kept": 0.0,
+    "flexibility": 5358.780889406151
+   }
+  },
+  "fall_100bp_deposit_0": {
+   "ten_cost_jan2027": 334092.3859720648,
+   "extra_treasuries_cost_jan2027": 30084.583453269286,
+   "completion_ladder_jan2028": 35256.455337936524,
+   "completion_standard_jan2028": 66368.2635214332,
+   "ladder_unbought_jan2027": 34092.3859720648,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 42388.90266921236,
+     "short_by_year": {
+      "2033": 42388.90266921236
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 7.275957614183426e-12
+    },
+    "zero": {
+     "short_total": 82913.64066931643,
+     "short_by_year": {
+      "2033": 42673.08721810358,
+      "2034": 2305.0704425030854,
+      "2035": 2676.4834128546063,
+      "2036": 3169.9325284207953,
+      "2037": 3883.9186297092965,
+      "2038": 5340.27453470308,
+      "2039": 5442.579512473974,
+      "2040": 5425.630278601231,
+      "2041": 6117.50254419868,
+      "2042": 5879.161567748102
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 85138.67706701811,
+     "short_by_year": {
+      "2033": 42720.16752626366,
+      "2034": 2625.8330154539,
+      "2035": 3006.0585929312074,
+      "2036": 3510.8277453823102,
+      "2037": 4241.63852711684,
+      "2038": 5509.737413100513,
+      "2039": 5609.319465047476,
+      "2040": 5584.769284955903,
+      "2041": 6290.622952273261,
+      "2042": 6039.702544493048
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   }
+  },
+  "fall_200bp_deposit_150000": {
+   "ten_cost_jan2027": 369709.6648946821,
+   "extra_treasuries_cost_jan2027": 24335.90683225495,
+   "completion_ladder_jan2028": 71382.88175668666,
+   "completion_standard_jan2028": 96302.91490378504,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 38866.52265908269
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2548.6765764033553
+    },
+    "standard": {
+     "short_total": 1.4551915228366852e-11,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 53697.085096214956,
+    "floor_money": 53697.085096214956,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 61363.2676447664,
+    "moved_pays": 0.0,
+    "bottom_raw": 59468.2609342895,
+    "bottom": 55000.0,
+    "top_raw": 59468.2609342895,
+    "top": 55000.0,
+    "funds_pay": 61363.2676447664,
+    "contribution": 55000.0,
+    "excess": 6363.267644766398,
+    "half_kept": 0.0,
+    "flexibility": 6363.267644766398
+   }
+  },
+  "fall_200bp_deposit_112500": {
+   "ten_cost_jan2027": 369709.6648946821,
+   "extra_treasuries_cost_jan2027": 24335.90683225495,
+   "completion_ladder_jan2028": 71382.88175668666,
+   "completion_standard_jan2028": 96302.91490378504,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 38866.52265908269
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2548.6765764033553
+    },
+    "standard": {
+     "short_total": 1.4551915228366852e-11,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 16197.085096214956,
+    "floor_money": 16197.085096214956,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 18509.497602024483,
+    "moved_pays": 0.0,
+    "bottom_raw": 17937.891435833233,
+    "bottom": 15000.0,
+    "top_raw": 17937.891435833233,
+    "top": 15000.0,
+    "funds_pay": 18509.497602024483,
+    "contribution": 15000.0,
+    "excess": 3509.497602024483,
+    "half_kept": 0.0,
+    "flexibility": 3509.497602024483
+   }
+  },
+  "fall_200bp_deposit_75000": {
+   "ten_cost_jan2027": 369709.6648946821,
+   "extra_treasuries_cost_jan2027": 24335.90683225495,
+   "completion_ladder_jan2028": 71382.88175668666,
+   "completion_standard_jan2028": 96302.91490378504,
+   "ladder_unbought_jan2027": 0.0,
+   "extra_treasuries_share_bought": 0.14514901412699374,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 5641.437446510325
+    },
+    "zero": {
+     "short_total": 25596.736563633312,
+     "short_by_year": {
+      "2033": 464.6003184215879,
+      "2034": 1402.225710468345,
+      "2035": 1601.5101347789678,
+      "2036": 1913.6568804984781,
+      "2037": 2142.5331279375823,
+      "2038": 3429.382751572135,
+      "2039": 3496.181863509999,
+      "2040": 3463.169892322265,
+      "2041": 3919.959217177202,
+      "2042": 3763.516666946751
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 28088.866653805504,
+     "short_by_year": {
+      "2033": 773.7101636439838,
+      "2034": 1718.7905650382818,
+      "2035": 1924.9362647260568,
+      "2036": 2247.383182802536,
+      "2037": 2495.224000434275,
+      "2038": 3604.504966898996,
+      "2039": 3668.4366110268093,
+      "2040": 3627.261824473673,
+      "2041": 4099.155093940208,
+      "2042": 3929.463980820685
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   }
+  },
+  "fall_200bp_deposit_0": {
+   "ten_cost_jan2027": 369709.6648946821,
+   "extra_treasuries_cost_jan2027": 24335.90683225495,
+   "completion_ladder_jan2028": 71382.88175668666,
+   "completion_standard_jan2028": 96302.91490378504,
+   "ladder_unbought_jan2027": 69709.66489468212,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 82642.39894437135,
+     "short_by_year": {
+      "2033": 50000.0,
+      "2034": 32642.398944371347
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "zero": {
+     "short_total": 110786.81014475113,
+     "short_by_year": {
+      "2033": 50000.0,
+      "2034": 33173.59580917049,
+      "2035": 1729.4351197240248,
+      "2036": 2041.5762284038647,
+      "2037": 2554.2498259052227,
+      "2038": 4042.141473756521,
+      "2039": 4119.626426470415,
+      "2040": 4079.2050089139448,
+      "2041": 4616.1256967255395,
+      "2042": 4430.854555681108
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 112759.31660464732,
+     "short_by_year": {
+      "2033": 50000.0,
+      "2034": 33283.44938961508,
+      "2035": 2052.7387164906468,
+      "2036": 2375.180029166717,
+      "2037": 2905.1156365513307,
+      "2038": 4216.53016311134,
+      "2039": 4291.317050164551,
+      "2040": 4243.151010429472,
+      "2041": 4795.169171798982,
+      "2042": 4596.665437319192
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   }
+  }
+ },
+ "B_fall_during_2027": {
+  "fall_0bp_deposit_150000": {
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 75934.02285672241
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 110838.03193015669,
+    "floor_money": 81244.27740480486,
+    "most_binds": false,
+    "vt_bought": 29593.754525351833,
+    "floor_pays": 102365.47319642748,
+    "moved_pays": 20137.661626131423,
+    "bottom_raw": 97605.07604520187,
+    "bottom": 95000.0,
+    "top_raw": 117142.44956602114,
+    "top": 115000.0,
+    "funds_pay": 122503.1348225589,
+    "contribution": 115000.0,
+    "excess": 7503.134822558903,
+    "half_kept": 21179.178869581778,
+    "flexibility": 28682.313692140684
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 102365.47319642748,
+    "top_planrun": 115000.0,
+    "bottom_planrun": 95000.0
+   }
+  },
+  "fall_0bp_deposit_112500": {
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 75934.02285672241
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 73338.03193015669,
+    "floor_money": 56251.0,
+    "most_binds": true,
+    "vt_bought": 17087.031930156692,
+    "floor_pays": 70874.6562429479,
+    "moved_pays": 11627.21231973549,
+    "bottom_raw": 67578.70594703504,
+    "bottom": 65000.0,
+    "top_raw": 78859.32006768175,
+    "top": 75000.0,
+    "funds_pay": 82501.86856268339,
+    "contribution": 75000.0,
+    "excess": 7501.86856268339,
+    "half_kept": 12228.570230554122,
+    "flexibility": 19730.43879323751
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 70874.6562429479,
+    "top_planrun": 75000.0,
+    "bottom_planrun": 65000.0
+   }
+  },
+  "fall_0bp_deposit_75000": {
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 75934.02285672241
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 35838.0319301567,
+    "floor_money": 35838.0319301567,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 45154.898463558806,
+    "moved_pays": 0.0,
+    "bottom_raw": 43055.01807129673,
+    "bottom": 40000.0,
+    "top_raw": 43055.01807129673,
+    "top": 40000.0,
+    "funds_pay": 45154.898463558806,
+    "contribution": 40000.0,
+    "excess": 5154.898463558806,
+    "half_kept": 0.0,
+    "flexibility": 5154.898463558806
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 45154.898463558806,
+    "top_planrun": 40000.0,
+    "bottom_planrun": 40000.0
+   }
+  },
+  "fall_0bp_deposit_0": {
+   "completion_ladder_jan2028": 2388.148374122341,
+   "completion_standard_jan2028": 39161.9680698433,
+   "ladder_unbought_jan2028": 2388.148374122341,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 3016.2297452894345,
+     "short_by_year": {
+      "2033": 3016.2297452894345
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 7.275957614183426e-12
+    },
+    "zero": {
+     "short_total": 57455.45735757391,
+     "short_by_year": {
+      "2033": 5447.577424593139,
+      "2034": 3179.73050637744,
+      "2035": 3755.909446315265,
+      "2036": 4451.496468660538,
+      "2037": 5371.483256777676,
+      "2038": 6640.428009432406,
+      "2039": 6777.167627727838,
+      "2040": 6802.7178811019985,
+      "2041": 7653.151704571792,
+      "2042": 7375.79503201582
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 59911.7756938819,
+     "short_by_year": {
+      "2033": 5740.383545517063,
+      "2034": 3502.9046547166945,
+      "2035": 4088.8910256313975,
+      "2036": 4795.964086367188,
+      "2037": 5731.717081726347,
+      "2038": 6804.957410342227,
+      "2039": 6938.913369312293,
+      "2040": 6956.9404219161515,
+      "2041": 7820.21383828378,
+      "2042": 7530.890260068758
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 0.0,
+    "top_planrun": 0.0,
+    "bottom_planrun": 0.0
+   }
+  },
+  "fall_50bp_deposit_150000": {
+   "completion_ladder_jan2028": 2448.6297778505295,
+   "completion_standard_jan2028": 40821.26259531224,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 66345.47623836882
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 109178.73740468777,
+    "floor_money": 80028.01451763613,
+    "most_binds": false,
+    "vt_bought": 29150.72288705164,
+    "floor_pays": 98365.319552749,
+    "moved_pays": 19643.25486156806,
+    "bottom_raw": 94211.78378470846,
+    "bottom": 90000.0,
+    "top_raw": 113318.22269427059,
+    "top": 110000.0,
+    "funds_pay": 118008.57441431706,
+    "contribution": 110000.0,
+    "excess": 8008.57441431706,
+    "half_kept": 20862.117163051586,
+    "flexibility": 28870.69157736865
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 98365.319552749,
+    "top_planrun": 110000.0,
+    "bottom_planrun": 90000.0
+   }
+  },
+  "fall_50bp_deposit_112500": {
+   "completion_ladder_jan2028": 2448.6297778505295,
+   "completion_standard_jan2028": 40821.26259531224,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 66345.47623836882
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 71678.73740468777,
+    "floor_money": 56251.0,
+    "most_binds": true,
+    "vt_bought": 15427.737404687767,
+    "floor_pays": 69140.13328348064,
+    "moved_pays": 10396.002148963502,
+    "bottom_raw": 66220.64887672254,
+    "bottom": 65000.0,
+    "top_raw": 76332.54638875186,
+    "top": 75000.0,
+    "funds_pay": 79536.13543244413,
+    "contribution": 75000.0,
+    "excess": 4536.1354324441345,
+    "half_kept": 11041.07320235113,
+    "flexibility": 15577.208634795272
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 69140.13328348064,
+    "top_planrun": 75000.0,
+    "bottom_planrun": 65000.0
+   }
+  },
+  "fall_50bp_deposit_75000": {
+   "completion_ladder_jan2028": 2448.6297778505295,
+   "completion_standard_jan2028": 40821.26259531224,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 66345.47623836882
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 34178.73740468776,
+    "floor_money": 34178.73740468776,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 42010.31909870396,
+    "moved_pays": 0.0,
+    "bottom_raw": 40236.407685650585,
+    "bottom": 40000.0,
+    "top_raw": 40236.407685650585,
+    "top": 40000.0,
+    "funds_pay": 42010.31909870396,
+    "contribution": 40000.0,
+    "excess": 2010.3190987039634,
+    "half_kept": 0.0,
+    "flexibility": 2010.3190987039634
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 42010.31909870396,
+    "top_planrun": 40000.0,
+    "bottom_planrun": 40000.0
+   }
+  },
+  "fall_50bp_deposit_0": {
+   "completion_ladder_jan2028": 2448.6297778505295,
+   "completion_standard_jan2028": 40821.26259531224,
+   "ladder_unbought_jan2028": 2448.6297778505295,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 9194.65589662396,
+     "short_by_year": {
+      "2033": 3284.0273154041424,
+      "2034": 347.81665489648003,
+      "2035": 419.38930409646855,
+      "2036": 500.2890791383106,
+      "2037": 599.2719410796053,
+      "2038": 742.2304095556829,
+      "2039": 762.6679525615909,
+      "2040": 788.0260716481062,
+      "2041": 890.5100110848143,
+      "2042": 860.4271571587597
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "zero": {
+     "short_total": 57455.45735757391,
+     "short_by_year": {
+      "2033": 5447.577424593139,
+      "2034": 3179.73050637744,
+      "2035": 3755.909446315265,
+      "2036": 4451.496468660538,
+      "2037": 5371.483256777676,
+      "2038": 6640.428009432406,
+      "2039": 6777.167627727838,
+      "2040": 6802.7178811019985,
+      "2041": 7653.151704571792,
+      "2042": 7375.79503201582
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 59911.7756938819,
+     "short_by_year": {
+      "2033": 5740.383545517063,
+      "2034": 3502.9046547166945,
+      "2035": 4088.8910256313975,
+      "2036": 4795.964086367188,
+      "2037": 5731.717081726347,
+      "2038": 6804.957410342227,
+      "2039": 6938.913369312293,
+      "2040": 6956.9404219161515,
+      "2041": 7820.21383828378,
+      "2042": 7530.890260068758
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 0.0,
+    "top_planrun": 0.0,
+    "bottom_planrun": 0.0
+   }
+  },
+  "fall_100bp_deposit_150000": {
+   "completion_ladder_jan2028": 2510.642912285474,
+   "completion_standard_jan2028": 42569.02405728219,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 57385.52347781163
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 107430.9759427178,
+    "floor_money": 78746.90536601216,
+    "most_binds": false,
+    "vt_bought": 28684.07057670565,
+    "floor_pays": 94421.8939683441,
+    "moved_pays": 19140.798674475478,
+    "bottom_raw": 90837.86033364195,
+    "bottom": 90000.0,
+    "top_raw": 109503.15152496398,
+    "top": 105000.0,
+    "funds_pay": 113562.69264281957,
+    "contribution": 105000.0,
+    "excess": 8562.692642819573,
+    "half_kept": 20528.150996566877,
+    "flexibility": 29090.84363938644
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 94421.8939683441,
+    "top_planrun": 105000.0,
+    "bottom_planrun": 90000.0
+   }
+  },
+  "fall_100bp_deposit_112500": {
+   "completion_ladder_jan2028": 2510.642912285474,
+   "completion_standard_jan2028": 42569.02405728219,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 57385.52347781163
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 69930.9759427178,
+    "floor_money": 56251.0,
+    "most_binds": true,
+    "vt_bought": 13679.975942717807,
+    "floor_pays": 67448.059487881,
+    "moved_pays": 9128.609019804686,
+    "bottom_raw": 64887.88934470424,
+    "bottom": 60000.0,
+    "top_raw": 73789.71984948867,
+    "top": 70000.0,
+    "funds_pay": 76576.66850768568,
+    "contribution": 70000.0,
+    "excess": 6576.668507685681,
+    "half_kept": 9790.26359004887,
+    "flexibility": 16366.932097734549
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 67448.059487881,
+    "top_planrun": 70000.0,
+    "bottom_planrun": 60000.0
+   }
+  },
+  "fall_100bp_deposit_75000": {
+   "completion_ladder_jan2028": 2510.642912285474,
+   "completion_standard_jan2028": 42569.02405728219,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 57385.52347781163
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 32430.975942717807,
+    "floor_money": 32430.975942717807,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 38886.53347735095,
+    "moved_pays": 0.0,
+    "bottom_raw": 37410.49187235495,
+    "bottom": 35000.0,
+    "top_raw": 37410.49187235495,
+    "top": 35000.0,
+    "funds_pay": 38886.53347735095,
+    "contribution": 35000.0,
+    "excess": 3886.533477350953,
+    "half_kept": 0.0,
+    "flexibility": 3886.533477350953
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 38886.53347735095,
+    "top_planrun": 35000.0,
+    "bottom_planrun": 35000.0
+   }
+  },
+  "fall_100bp_deposit_0": {
+   "completion_ladder_jan2028": 2510.642912285474,
+   "completion_standard_jan2028": 42569.02405728219,
+   "ladder_unbought_jan2028": 2510.642912285474,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 15154.538620951134,
+     "short_by_year": {
+      "2033": 3547.86319021901,
+      "2034": 689.7685033442467,
+      "2035": 829.2933433784201,
+      "2036": 987.2944084536139,
+      "2037": 1181.580983500411,
+      "2038": 1460.8050720499014,
+      "2039": 1497.9851089419099,
+      "2040": 1542.2587535778002,
+      "2041": 1739.6501596230664,
+      "2042": 1678.0390978627547
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "zero": {
+     "short_total": 57455.45735757391,
+     "short_by_year": {
+      "2033": 5447.577424593139,
+      "2034": 3179.73050637744,
+      "2035": 3755.909446315265,
+      "2036": 4451.496468660538,
+      "2037": 5371.483256777676,
+      "2038": 6640.428009432406,
+      "2039": 6777.167627727838,
+      "2040": 6802.7178811019985,
+      "2041": 7653.151704571792,
+      "2042": 7375.79503201582
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 59911.7756938819,
+     "short_by_year": {
+      "2033": 5740.383545517063,
+      "2034": 3502.9046547166945,
+      "2035": 4088.8910256313975,
+      "2036": 4795.964086367188,
+      "2037": 5731.717081726347,
+      "2038": 6804.957410342227,
+      "2039": 6938.913369312293,
+      "2040": 6956.9404219161515,
+      "2041": 7820.21383828378,
+      "2042": 7530.890260068758
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 0.0,
+    "top_planrun": 0.0,
+    "bottom_planrun": 0.0
+   }
+  },
+  "fall_200bp_deposit_150000": {
+   "completion_ladder_jan2028": 2639.4205239972994,
+   "completion_standard_jan2028": 46350.68297588834,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 41197.66681984192
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 103649.31702411166,
+    "floor_money": 75974.94937867385,
+    "most_binds": false,
+    "vt_bought": 27674.367645437815,
+    "floor_pays": 86693.81706925159,
+    "moved_pays": 18109.53420206886,
+    "bottom_raw": 84140.47254194226,
+    "bottom": 80000.0,
+    "top_raw": 101890.40134213654,
+    "top": 100000.0,
+    "funds_pay": 104803.35127132044,
+    "contribution": 100000.0,
+    "excess": 4803.35127132044,
+    "half_kept": 19805.54315820885,
+    "flexibility": 24608.89442952929
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 86693.81706925159,
+    "top_planrun": 100000.0,
+    "bottom_planrun": 80000.0
+   }
+  },
+  "fall_200bp_deposit_112500": {
+   "completion_ladder_jan2028": 2639.4205239972994,
+   "completion_standard_jan2028": 46350.68297588834,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 41197.66681984192
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 66149.31702411166,
+    "floor_money": 56251.0,
+    "most_binds": true,
+    "vt_bought": 9898.31702411166,
+    "floor_pays": 64187.129360975065,
+    "moved_pays": 6477.254078129623,
+    "bottom_raw": 62296.66172420436,
+    "bottom": 60000.0,
+    "top_raw": 68645.29540106803,
+    "top": 65000.0,
+    "funds_pay": 70664.38343910468,
+    "contribution": 65000.0,
+    "excess": 5664.383439104684,
+    "half_kept": 7083.86719170419,
+    "flexibility": 12748.250630808878
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 64187.129360975065,
+    "top_planrun": 65000.0,
+    "bottom_planrun": 60000.0
+   }
+  },
+  "fall_200bp_deposit_75000": {
+   "completion_ladder_jan2028": 2639.4205239972994,
+   "completion_standard_jan2028": 46350.68297588834,
+   "ladder_unbought_jan2028": 0.0,
+   "extra_treasuries_share_bought": 1.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 41197.66681984192
+    },
+    "zero": {
+     "short_total": 0.0,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 2604.291571075504
+    },
+    "standard": {
+     "short_total": 7.275957614183426e-12,
+     "short_by_year": {},
+     "first_year_short": null,
+     "left_after_2042": 7.275957614183426e-12
+    }
+   },
+   "facility": {
+    "left_for_building": 28649.31702411166,
+    "floor_money": 28649.31702411166,
+    "most_binds": true,
+    "vt_bought": 0.0,
+    "floor_pays": 32691.284029265975,
+    "moved_pays": 0.0,
+    "bottom_raw": 31728.445917060555,
+    "bottom": 30000.0,
+    "top_raw": 31728.445917060555,
+    "top": 30000.0,
+    "funds_pay": 32691.284029265975,
+    "contribution": 30000.0,
+    "excess": 2691.284029265975,
+    "half_kept": 0.0,
+    "flexibility": 2691.284029265975
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 32691.284029265975,
+    "top_planrun": 30000.0,
+    "bottom_planrun": 30000.0
+   }
+  },
+  "fall_200bp_deposit_0": {
+   "completion_ladder_jan2028": 2639.4205239972994,
+   "completion_standard_jan2028": 46350.68297588834,
+   "ladder_unbought_jan2028": 2639.4205239972994,
+   "extra_treasuries_share_bought": 0.0,
+   "adequacy": {
+    "forwards": {
+     "short_total": 26457.904533552915,
+     "short_by_year": {
+      "2033": 4063.9995429473347,
+      "2034": 1356.6459874853754,
+      "2035": 1621.7837051381648,
+      "2036": 1923.2514153620796,
+      "2037": 2297.7601237961426,
+      "2038": 2830.8048047415505,
+      "2039": 2891.333529344818,
+      "2040": 2955.784815345134,
+      "2041": 3322.311918593521,
+      "2042": 3194.2286907987946
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "zero": {
+     "short_total": 57455.45735757391,
+     "short_by_year": {
+      "2033": 5447.577424593139,
+      "2034": 3179.73050637744,
+      "2035": 3755.909446315265,
+      "2036": 4451.496468660538,
+      "2037": 5371.483256777676,
+      "2038": 6640.428009432406,
+      "2039": 6777.167627727838,
+      "2040": 6802.7178811019985,
+      "2041": 7653.151704571792,
+      "2042": 7375.79503201582
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    },
+    "standard": {
+     "short_total": 59911.7756938819,
+     "short_by_year": {
+      "2033": 5740.383545517063,
+      "2034": 3502.9046547166945,
+      "2035": 4088.8910256313975,
+      "2036": 4795.964086367188,
+      "2037": 5731.717081726347,
+      "2038": 6804.957410342227,
+      "2039": 6938.913369312293,
+      "2040": 6956.9404219161515,
+      "2041": 7820.21383828378,
+      "2042": 7530.890260068758
+     },
+     "first_year_short": 2033,
+     "left_after_2042": 0.0
+    }
+   },
+   "facility": {
+    "left_for_building": 0.0,
+    "floor_money": 0.0,
+    "vt_bought": 0.0,
+    "floor_pays": 0.0,
+    "moved_pays": 0.0,
+    "bottom_raw": 0.0,
+    "bottom": 0.0,
+    "top_raw": 0.0,
+    "top": 0.0,
+    "funds_pay": 0.0,
+    "contribution": 0.0,
+    "excess": 0.0,
+    "half_kept": 0.0,
+    "flexibility": 0.0,
+    "most_binds": false
+   },
+   "check_planrun": {
+    "floor_pays_planrun": 0.0,
+    "top_planrun": 0.0,
+    "bottom_planrun": 0.0
+   }
+  }
+ },
+ "register_check_max_abs_diff_dollars": 1.6370904631912708e-11
+}
