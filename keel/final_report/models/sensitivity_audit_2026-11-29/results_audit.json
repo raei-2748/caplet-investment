@@ -1,0 +1,193 @@
+{
+ "range_house": {
+  "n": 200000,
+  "distinct_bottoms": 19,
+  "distinct_tops": 29,
+  "min_pay_over_Z": 1.0069310751249962,
+  "share_pay_below_Z": 0.0,
+  "share_T_above_Z_less_haircut": 0.0,
+  "rounding_slack_pct_of_Z_p0_p1_p5_p50_p95": [
+   7.417796833120252e-06,
+   0.04257493100029025,
+   0.21399409924399196,
+   2.0993457339343915,
+   4.1806715143860504
+  ],
+  "rounding_slack_dollars_p5_p50_p95": [
+   253.7508542766773,
+   2499.896190128653,
+   4749.614568433002
+  ],
+  "cost_tolerance_zero_interest_pct_p0_p1_p5_p50": [
+   0.5000074177968328,
+   0.5425749310002864,
+   0.713994099243988,
+   2.5993457339343937
+  ],
+  "cost_tolerance_own_rates_pct_p0_p1_p5_p50": [
+   1.683686992217015,
+   3.481817171593072,
+   4.195820352035516,
+   6.467117414438683
+  ],
+  "cost_tolerance_bottom_zero_interest_pct_p0_p1_p5_p50": [
+   0.6061704362534504,
+   9.449909071371676,
+   12.143370137753728,
+   18.734340510960568
+  ],
+  "share_under_top_075": 0.058385,
+  "share_slack_below_025pct": 0.058385,
+  "agreement_of_the_two": 1.0,
+  "rounding_lottery_estimate": 0.05953526517187493,
+  "share_under_bottom_075": 3e-05,
+  "share_either_end_short_075": 0.10389,
+  "share_floor_alone_below_bottom_075": 0.048455,
+  "largest_under_top_075": 447.1121801183035
+ },
+ "range_history": {
+  "n": 1770,
+  "distinct_bottoms": 1,
+  "distinct_tops": 9,
+  "min_pay_over_Z": 1.0380499564667252,
+  "share_pay_below_Z": 0.0,
+  "share_T_above_Z_less_haircut": 0.0,
+  "rounding_slack_pct_of_Z_p0_p1_p5_p50_p95": [
+   0.0010378763381009132,
+   0.04968139422634385,
+   0.21322918376680777,
+   2.0592613264711415,
+   3.9956163100527
+  ],
+  "rounding_slack_dollars_p5_p50_p95": [
+   257.6962114043825,
+   2467.186604798626,
+   4723.265258630983
+  ],
+  "cost_tolerance_zero_interest_pct_p0_p1_p5_p50": [
+   0.5010378763381063,
+   0.5496813942263421,
+   0.7132291837668064,
+   2.5592613264711463
+  ],
+  "cost_tolerance_own_rates_pct_p0_p1_p5_p50": [
+   4.240758914656406,
+   4.404689894478236,
+   4.56509356354012,
+   6.328651453414313
+  ],
+  "cost_tolerance_bottom_zero_interest_pct_p0_p1_p5_p50": [
+   6.391634891468301,
+   10.428735899984048,
+   14.61157085392492,
+   20.182857222131705
+  ],
+  "share_under_top_075": 0.059322033898305086,
+  "share_slack_below_025pct": 0.059322033898305086,
+  "agreement_of_the_two": 1.0,
+  "rounding_lottery_estimate": 0.05973073722000627,
+  "share_under_bottom_075": 0.0,
+  "share_either_end_short_075": 0.059322033898305086,
+  "share_floor_alone_below_bottom_075": 0.0,
+  "largest_under_top_075": 325.28053946755244
+ },
+ "ten_payments_fund_costs": {
+  "cost_0.005_zero_interest": {
+   "short_total": 0.0,
+   "short_by_year": {},
+   "left_after_2042": 1412.54
+  },
+  "cost_0.005_table2_standard": {
+   "short_total": 0.0,
+   "short_by_year": {},
+   "left_after_2042": 0.0
+  },
+  "cost_0.005_forwards": {
+   "short_total": 0.0,
+   "short_by_year": {},
+   "left_after_2042": 74030.79
+  },
+  "cost_0.0075_zero_interest": {
+   "short_total": 25.03,
+   "short_by_year": {
+    "2036": 25.03
+   },
+   "left_after_2042": 841.69
+  },
+  "cost_0.0075_table2_standard": {
+   "short_total": 593.47,
+   "short_by_year": {
+    "2036": 471.21,
+    "2037": 122.26
+   },
+   "left_after_2042": 0.0
+  },
+  "cost_0.0075_forwards": {
+   "short_total": 0.0,
+   "short_by_year": {},
+   "left_after_2042": 73079.17
+  },
+  "cost_0.01_zero_interest": {
+   "short_total": 601.19,
+   "short_by_year": {
+    "2036": 498.29,
+    "2037": 102.9
+   },
+   "left_after_2042": 821.98
+  },
+  "cost_0.01_table2_standard": {
+   "short_total": 1186.93,
+   "short_by_year": {
+    "2036": 942.42,
+    "2037": 244.51
+   },
+   "left_after_2042": 0.0
+  },
+  "cost_0.01_forwards": {
+   "short_total": 0.0,
+   "short_by_year": {},
+   "left_after_2042": 72127.55
+  }
+ },
+ "reserve_2033_yield_shift": {
+  "-200bp": {
+   "forwards_basis": 471930.04306041886,
+   "figure1_fee_basis": 452470.9461638714,
+   "ten_payments_value": 433511.25681891525,
+   "ratio_forwards_basis": 1.088622349794141
+  },
+  "-100bp": {
+   "forwards_basis": 458417.6892049232,
+   "figure1_fee_basis": 439047.0700744795,
+   "ten_payments_value": 415774.99994178244,
+   "ratio_forwards_basis": 1.1025619367905999
+  },
+  "0bp": {
+   "forwards_basis": 445655.4689371664,
+   "figure1_fee_basis": 426370.68233849347,
+   "ten_payments_value": 399089.02046706824,
+   "ratio_forwards_basis": 1.116681858136813
+  },
+  "100bp": {
+   "forwards_basis": 433595.03561542084,
+   "figure1_fee_basis": 414393.5243451171,
+   "ten_payments_value": 383383.01856272295,
+   "ratio_forwards_basis": 1.1309708949575787
+  },
+  "200bp": {
+   "forwards_basis": 422191.43149314297,
+   "figure1_fee_basis": 403070.72328128456,
+   "ten_payments_value": 368591.7300561111,
+   "ratio_forwards_basis": 1.145417536711614
+  }
+ },
+ "flexibility": {
+  "central_path": 28682.313692140684,
+  "central_half_kept": 21179.178869581778,
+  "central_excess": 7503.134822558903,
+  "house_median": 28623.812442236784,
+  "house_median_half_kept": 20486.495245937913,
+  "house_median_excess": 7974.821603130491,
+  "house_share_below_central": 0.50237
+ }
+}
