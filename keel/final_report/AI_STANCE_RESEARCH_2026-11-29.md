@@ -1,0 +1,511 @@
+# Wharton and generative AI: what the evidence says, and what it means for our Final Report
+
+Independent research for Team Caplet, Sun 29 Nov 2026 (Sydney). Asked for in the project thread on 29 Nov. This file
+recommends; it does not edit the report. The draft read is the tab "big w's big w" in the FINAL REPORT Google Doc,
+exported on 29 Nov 2026 at about 12:05 Sydney. A second, later-looking version of Section 3 sits in another tab of the
+same doc (it carries "[TEAM: ...]" markers and a longer "Use of generative AI" paragraph); where it matters, this file
+calls it "the marked-up tab".
+
+How to read this file. Every claim is labelled:
+
+- **Fact**: quoted or read directly from the source named, with its URL.
+- **Inference**: my reasoning from facts; another reader could reasonably disagree.
+- **Speculation**: a guess with no direct evidence; treat it as a question, not a finding.
+
+No scoring weights, judging preferences, winning teams or precedents are invented here. Where no evidence exists, the
+file says so.
+
+---
+
+## 1. Executive summary
+
+1. **The competition's own rule is narrower than Wharton's general enthusiasm.** Fact: the 2026-27 Rules & Roles page
+   says teams "may use generative AI tools (such as ChatGPT) for brainstorming and idea generation", that "AI-generated
+   work may not be submitted as your own", and that AI material in the report "must be properly cited". The Global
+   Youth AI policy page adds, for this competition: "If you use AI to assist you in any way during the competition, how
+   you use it must be recorded in your Works Cited pages." The Final Report instructions say: "Cite all sources, images,
+   media, and generative AI use in APA format."
+2. **The most at-risk uses are not the AI-heavy research or the models. They are AI-written or AI-revised prose in the
+   submitted documents, and an AI tool operating WInS.** Brainstorming is explicitly allowed. Code, modelling and
+   research synthesis are not mentioned either way (ambiguous). Wording that AI wrote and the team submitted meets the
+   rule's own prohibition head-on unless it is cited, and Global Youth's general statement asks students to "use their
+   voice and words" even then. Citation is necessary; it may not be sufficient.
+3. **Neither side of our internal disagreement is right as stated.** Wharton the School is strongly pro-AI, but its
+   message, including from this competition's own academic director, is "use AI, then own the judgement". Global Youth
+   shares that message, and in practice it has also shown that it notices and dislikes AI-shaped voice in student
+   entries (Comment and Win 2024). There is no public evidence that disclosed AI use helps or hurts semifinal selection.
+4. **Mentioning Keel is not the risk. Inconsistency is.** The single most dangerous sentence in the draft is "On 6
+   November, we finally put Keel's drafts aside and wrote the IPS ourselves." The team's own record says the team wrote
+   its IPS "with other tools", and the marked-up tab says the team "turned to Claude to help us rewrite and merge our
+   versions of the IPS". If AI helped, that sentence is a false claim of sole authorship, in the one section judges read
+   for authenticity, beside a disclosure that says otherwise.
+5. **Recommendation: keep a short AI thread in the reflection, rewritten around a decision and a verification, and
+   move the detail to a full, task-by-task disclosure on the References page** (which sits outside the 12-page limit).
+   Removing the AI story entirely while the References page lists extensive AI use would look like hiding it; expanding
+   it would make the reflection about the tool rather than about Laura.
+6. **Confidence.** High on what the rules say. Moderate on how evaluators will read an AI narrative. Low on any effect
+   on scoring, because Wharton publishes none.
+
+---
+
+## 2. Analysis by circle
+
+### Circle I: the Wharton Global High School Investment Competition
+
+**What the rules say (facts).**
+
+- Rules & Roles, "Use of Generative AI" (read 29 Nov 2026; the page carries 2026-27 dates):
+  > Teams may use generative AI tools (such as ChatGPT) for brainstorming and idea generation. However:
+  > AI-generated content may be inaccurate, incomplete, or misleading and should be used with caution.
+  > AI-generated work may not be submitted as your own.
+  > Any AI-generated material included in your report must be properly cited, just like any other reference source.
+  > Plagiarism, misuse of AI, or any other form of academic dishonesty will be handled in accordance with the
+  > Competition Ethics and Code of Conduct policies.
+  ([Rules & Roles](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/rules-roles/))
+- The same page's "AI Policy" section: "You may use generative AI programs ... to help generate ideas and to
+  brainstorm ... Beware that use may also stifle your own independent thinking and creativity. You may not submit any
+  work generated by an AI program as your own. If you include material generated by an AI program, it should be cited
+  like any other reference material (with due consideration for the quality of the reference, which may be poor)."
+- The Global Youth AI policy page repeats this for the competition and adds the strictest line anywhere: "If you use
+  AI to assist you in any way during the competition, how you use it must be recorded in your Works Cited pages."
+  ([AI Policy](https://globalyouth.wharton.upenn.edu/ai-policy/))
+- Ethics (same pages): "We trust that you will not lie about your investment decisions and outcomes, fabricate
+  analyses, invent teamwork and experiential stories ... or plagiarize existing strategies." Students "must abide by
+  the University of Pennsylvania's Code of Academic Integrity, which states a student's work must be their own ...
+  Plagiarism includes ... the use of another's words or ideas as if they are one's own." The programme "reserves the
+  right to engage its employees and third-party private investigatory firms and/or forensic analysts to ensure
+  compliance".
+- Team members are responsible for "developing and implementing the team's investment strategy; conducting research
+  and analysis; collaborating with teammates and placing trades through the team's shared WInS account" (Rules,
+  Teams 5).
+- Final Report instructions (team's copy, `competition/official/2026_27/2026_WGY_Final_Report_Instructions.txt`, l.57):
+  "Cite all sources, images, media, and generative AI use in APA format." Creativity and Presentation asks for "an
+  authentic team voice" and "original thinking and meaningful reflection". Articulation asks how "research,
+  collaboration, disagreement, decision-making, uncertainty, and learning shaped its investment thinking and final
+  recommendation".
+- The IPS instructions barred citations ("formal citations are not permitted") and said "Relevant sources and
+  supporting evidence must be included in the Final Report"
+  (`UPDATED_2026_WGY_Investment_Policy_FINAL.txt`, l.101-105). So AI help on the IPS can only be recorded in the Final
+  Report.
+
+**Who runs and judges it (facts).**
+
+- Academic Director: Professor Michael Roberts, William H. Lawrence Professor of Finance, founder of the Wharton
+  Financial Analytics Initiative ([competition page](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/)).
+  In October 2026 he said: "AI can run the numbers, but it cannot necessarily tell us whether to believe them, what to
+  do with them, or how to live with the consequences. Wharton's value is teaching people how to use knowledge well, and
+  how to own the decisions that come out of it." ([Wharton Magazine, Fall/Winter 2026](https://magazine.wharton.upenn.edu/issues/fall-winter-2026/why-wharton-why-now))
+  In 2023 he wrote that generative AI "will also place increased pressure on financial education" because "interpreting
+  the answer is the other half" ([Knowledge at Wharton, 27 Jun 2023](https://knowledge.wharton.upenn.edu/article/does-generative-ai-solve-the-financial-literacy-problem/)).
+- Eli Lesser, Senior Executive Director, Wharton Global Youth Program; Kara Dunn, Director, Communication and
+  Competitions ([2025-26 Annual Report, Nov 2026](https://globalyouth.wharton.upenn.edu/wp-content/uploads/2026/11/2026-WGY-Annual-Report_FINALv2.pdf)).
+- Who reads the Final Reports: in 2024-25, "24 Wharton students reviewed competitor reports"
+  ([2024-25 Annual Report](https://globalyouth.wharton.upenn.edu/wp-content/uploads/2025/10/2025-WGY-Annual-Report_F.pdf)).
+  Semifinal and finale judges are Wharton alumni and industry professionals
+  ([2026 finalists](https://globalyouth.wharton.upenn.edu/news/11-teams-advance-to-the-2026-wharton-global-high-school-investment-competition-global-finale/)).
+- Semifinalist badge criteria (2025-26): "Selected for outstanding investment strategy thesis, articulation of
+  process, demonstration of new knowledge, analytical skills, and creativity."
+  ([badge evidence PDF](https://globalyouth.wharton.upenn.edu/wp-content/uploads/2026/03/25-26-Semifinalist-Badge-Evidence.pdf))
+- Feedback: "Teams will not receive individual feedback. We will not provide you with information about how the
+  evaluators scored your team." ([FAQ](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/faq))
+
+**Judging commentary, 2023-2026 (facts).**
+
+- 2025 Global Finale: finalists "flaunted ... sentiment, SWOT and Pestel analyses, customized algorithms, AI
+  innovations, portfolio optimizations" (Diana Drake, 1 May 2025,
+  [wrap-up](https://globalyouth.wharton.upenn.edu/news/bam-investing-from-deerfield-academy-massachusetts-wins-the-2025-wharton-global-high-school-investment-competition)).
+  A finale judge: "What distinguished managers was clear thoughtfulness and reasoning behind all the decisions."
+- 2025 semifinal judge Melissa Ko Hahn: "one of the tendencies of people who are just starting out is to fall into
+  this trap of hiding behind fancy terms and formulas ... Oftentimes, the best solutions are made up of simple, elegant
+  ideas." ([24 Mar 2025](https://globalyouth.wharton.upenn.edu/news/lets-go-announcing-the-top-10-teams-advancing-to-the-wharton-investment-competitions-2025-global-finale))
+- 2025 client: "Thank you for making the investment plans and proposals not just about the numbers, but about
+  understanding and connecting with people." (2024-25 Annual Report)
+- I found no published Wharton statement praising, criticising or penalising an AI-assisted competition submission, and
+  no evidence on whether disclosed AI use affects semifinal selection. The "AI innovations" line shows AI-built analysis
+  reached the 2025 finale; it does not say how the work was disclosed, or whether AI wrote any of it.
+
+**Inference.** The rules separate three things: using AI (allowed for brainstorming, silent on the rest), what is
+submitted (must not be AI work "as your own"), and recording (every use, in Works Cited). They do not separate
+research, programming, modelling, investment judgement and authorship one by one. The closest the rules come is "work
+generated by an AI program", which in Global Youth's own definition covers "text, code, and images".
+
+### Circle II: the Wharton Global Youth Program
+
+**Facts.**
+
+- Statement of AI Use: "The Wharton Global Youth Program embraces generative artificial intelligence (AI) technology
+  and sees it as an important tool for students ... While these tools, if used properly, can generate new ideas, using
+  them can also stifle students' independent thinking and creativity. When students express themselves in the Wharton
+  Global Youth Program, they must use their voice and words ... AI-generated work should be cited like any other
+  reference material, including how and where students used AI-generated information ... ensure their final work
+  reflects their ideas, words, and creativity." ([AI Policy](https://globalyouth.wharton.upenn.edu/ai-policy/))
+- The same page's self-check: "Does this submission represent my voice, my opinion, my research? Did I come to my
+  current conclusion before or after using generative AI tools? ... Did I understand the key learnings and how to arrive
+  at the answers without the assistance of generative AI tools?"
+- Its guidance for pre-baccalaureate coursework (not the competition) lists as a "Don't": "Don't use AI for personal
+  reflection or opinion-based tasks. We are interested in hearing your opinions, your stories and your thoughts." And:
+  "Using AI to complete your portion of a group project instead of collaborating with your peers is considered academic
+  dishonesty."
+- The application integrity statement (for programme applications, not the competition) says: "treat generative AI as
+  you would the guidance or writings of another person ... it is also unacceptable to have AI substantially complete
+  the task", and that Wharton "may use its own proprietary and/or licensed AI solutions in order to identify
+  AI-authored elements of applications". No such statement appears for the competition.
+- Comment and Win 2024, a Global Youth competition: "At Wharton, we appreciate mind-blowing new tools like ChatGPT to
+  spark creative thinking. We hoped, however, that you would not use them to inform entire innovations and shape
+  complete comments. We got pretty good at detecting a 'generative' tone by Round 4 ... We celebrated commenters who drew
+  from their personal toolkit of experiences and knowledge."
+  ([28 Aug 2024](https://globalyouth.wharton.upenn.edu/news/whartons-2024-comment-and-win-contest-ends-with-innovation-and-inspiration))
+- Global Youth teaches AI: a residential "AI Leadership" programme in which students "engage directly with AI and GenAI
+  tools" ([programme page](https://globalyouth.wharton.upenn.edu/programs-courses/ai-leadership)). It has published
+  Ethan Mollick telling high-school readers to "Invite AI to Everything ... as long as you're being ethical about it"
+  and to "Be the Human in the Loop" ([5 Dec 2023](https://globalyouth.wharton.upenn.edu/articles/science-technology/ai-and-you-learn-to-be-the-human-in-the-loop)),
+  and Christian Terwiesch: "We still have to do the selection ... That is requiring the critical thinking"
+  ([27 Jan 2023](https://globalyouth.wharton.upenn.edu/articles/science-technology/whartons-christian-terwiesch-on-how-chatgpt-can-stimulate-your-thinking)).
+
+**Inference.** Global Youth does distinguish AI as a learning tool from AI as a substitute, and it draws the line at
+voice: ideas may come from AI if credited, but the expression and the reflection should be the student's own. Its one
+public reaction to AI-shaped student writing (Comment and Win) was negative and confident. A reflection whose polish
+reads as machine-made therefore carries a real risk with this organiser, whatever the disclosure says.
+
+### Circle III: the Wharton School
+
+**Facts.**
+
+- Dean Erika James: "As AI continues to commoditize the world's access to information, leaders need to prioritize the
+  human skills AI can't replicate. Things like sense-making, judgement, consensus-building, and above all,
+  accountability." ([The Wharton AI Advantage](https://www.wharton.upenn.edu/ai-advantage/), 2026)
+- Wharton launched the Wharton AI & Analytics Initiative in May 2024 (led by Vice Dean Eric Bradlow) with the first
+  business-school collaboration with OpenAI ([press release, 29 May 2024](https://news.wharton.upenn.edu/press-releases/2024/05/the-wharton-school-makes-strategic-investment-in-artificial-intelligence-research-and-teaching)),
+  and an AI for Business MBA major and undergraduate concentration in 2025
+  ([30 Apr 2026](https://www.wharton.upenn.edu/how-wharton-prepares-business-leaders-in-the-ai-era)).
+- Wharton research on dependency: Bastani et al. (PNAS, 2025) found high-school students did better in practice with
+  GPT-4 but worse on tests once it was taken away, and were "overly optimistic" about their own learning
+  ([PNAS](https://www.pnas.org/doi/10.1073/pnas.2422633122); [Knowledge at Wharton, 27 Aug 2024](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education)).
+  A 2026 follow-up: on-demand help reduces "productive struggle" ([24 Feb 2026](https://knowledge.wharton.upenn.edu/article/when-does-ai-assistance-undermine-learning)).
+- Shaw and Nave's "cognitive surrender": with a chatbot available, participants adopted its answer "more than 80
+  percent of the time" even when it was deliberately wrong, and were more confident
+  ([Wharton Magazine, Fall/Winter 2026](https://magazine.wharton.upenn.edu/issues/fall-winter-2026/is-ai-hijacking-our-brains/)).
+- Wharton Human-AI Research (May 2026): "as agents become more accurate, humans have less incentive to verify their
+  outputs carefully", and verification is "cognitively demanding"
+  ([post](https://ai.wharton.upenn.edu/updates/the-real-barrier-to-ai-agent-adoption-isnt-technology-its-psychology/)).
+- Wharton's AI-in-finance teaching stresses building tools "from first principles rather than starting from a chat
+  window" ([WAIAI, 14 Sep 2026](https://ai-analytics.wharton.upenn.edu/news/how-wharton-is-preparing-students-for-an-ai-driven-financial-future)).
+- Penn has no single student AI policy: "each instructor is responsible for setting their own guidelines"; absent
+  guidance, "treat the use of AI as you would treat assistance from another person"; "Be transparent about the use of
+  AI" ([CETLI](https://cetli.upenn.edu/resources/generative-ai/creating-ai-policies/);
+  [Penn ISC](https://isc.upenn.edu/security/AI-guidance)).
+
+**Where extrapolation works, and where it does not (inference).**
+
+- It works for values: the School and Global Youth say the same thing about judgement, verification and owning a
+  decision, and the competition's academic director says it most plainly. A reflection that shows the team catching
+  and overruling a confident AI output speaks directly to that.
+- It fails for permissions. MBA courses where professors require AI do not license the same use here, because Penn
+  leaves permission to each "instructor", and for this competition the "instructor" is the competition's own rule,
+  which names only brainstorming. Penn's own principle, "treat AI as assistance from another person", is useful here:
+  the competition already bans paid advisers and work done "on behalf of students", so AI that wrote what an adviser
+  may not write is the riskiest category.
+- It fails for audience. Wharton's research on cognitive surrender is about adults; its finding that high-school
+  students overrate their own learning with AI (Bastani) is the one most likely to shape how a high-school competition
+  reads heavy AI use.
+
+---
+
+## 3. Evidence register
+
+Proximity: I = competition, II = Global Youth, III = Wharton School or Penn, X = outside Wharton. Strength: A = primary,
+current, on point; B = primary but indirect or older; C = secondary or anecdotal.
+
+| # | Source | Date | Finding | Proximity | Strength |
+|---|---|---|---|---|---|
+| E1 | [Rules & Roles, "Use of Generative AI"](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/rules-roles/) | 2026-27 season, read 29 Nov 2026 | AI allowed "for brainstorming and idea generation"; AI work not to be "submitted as your own"; AI material cited | I | A |
+| E2 | [AI Policy page, Investment Competition section](https://globalyouth.wharton.upenn.edu/ai-policy/) | read 29 Nov 2026 | "If you use AI to assist you in any way during the competition, how you use it must be recorded in your Works Cited pages" | I | A |
+| E3 | Final Report Instructions (team's filed copy) | 9 Nov 2026 | "Cite all sources, images, media, and generative AI use in APA format"; "authentic team voice" | I | A |
+| E4 | IPS Instructions (updated, filed copy) | Oct 2026 | No citations in the IPS; sources "must be included in the Final Report" | I | A |
+| E5 | Rules & Roles, Ethics | 2026-27 | No fabricated analyses, no invented "teamwork and experiential stories"; Penn's Code applies; investigators may be used | I | A |
+| E6 | Rules & Roles, Teams 5 and Advisors | 2026-27 | Members place trades through the shared WInS account; advisers may not do work "on behalf of students"; paid agents banned | I | A (indirect for AI) |
+| E7 | [FAQ](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/faq) | 2026-27 | No feedback, no scores released | I | A |
+| E8 | [Semifinalist badge criteria](https://globalyouth.wharton.upenn.edu/wp-content/uploads/2026/03/25-26-Semifinalist-Badge-Evidence.pdf) | Mar 2026 | "articulation of process, demonstration of new knowledge" | I | B |
+| E9 | [2025 finale wrap-up](https://globalyouth.wharton.upenn.edu/news/bam-investing-from-deerfield-academy-massachusetts-wins-the-2025-wharton-global-high-school-investment-competition) | 1 May 2025 | Finalists showed "customized algorithms, AI innovations"; judges valued "reasoning behind all the decisions" | I | B |
+| E10 | [2025 semifinal announcement](https://globalyouth.wharton.upenn.edu/news/lets-go-announcing-the-top-10-teams-advancing-to-the-wharton-investment-competitions-2025-global-finale) | 24 Mar 2025 | Judge warns against "hiding behind fancy terms and formulas" | I | B |
+| E11 | [2024-25 Annual Report](https://globalyouth.wharton.upenn.edu/wp-content/uploads/2025/10/2025-WGY-Annual-Report_F.pdf) | Oct 2025 | 24 Wharton students reviewed reports | I | B |
+| E12 | [Wharton Magazine, Michael Roberts](https://magazine.wharton.upenn.edu/issues/fall-winter-2026/why-wharton-why-now) | 16 Oct 2026 | "AI can run the numbers, but it cannot necessarily tell us whether to believe them" | I (academic director) / III | A for values, B for rules |
+| E13 | [Roberts, Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/does-generative-ai-solve-the-financial-literacy-problem/) | 27 Jun 2023 | Interpreting AI's answer is "the other half"; more pressure on financial education | I / III | B |
+| E14 | [Global Youth Statement of AI Use and checklist](https://globalyouth.wharton.upenn.edu/ai-policy/) | read 29 Nov 2026 | "Embraces" AI; "must use their voice and words"; self-check questions | II | A |
+| E15 | Same page, pre-baccalaureate guidance | read 29 Nov 2026 | "Don't use AI for personal reflection or opinion-based tasks" (coursework) | II | B (not the competition) |
+| E16 | Same page, application integrity statement | read 29 Nov 2026 | AI not to "substantially complete" a task; AI-authored elements may be identified (applications only) | II | B |
+| E17 | [Comment and Win 2024 wrap-up](https://globalyouth.wharton.upenn.edu/news/whartons-2024-comment-and-win-contest-ends-with-innovation-and-inspiration) | 28 Aug 2024 | Organisers noticed "a 'generative' tone" and celebrated personal voice | II | B (a different contest) |
+| E18 | [Mollick for Global Youth](https://globalyouth.wharton.upenn.edu/articles/science-technology/ai-and-you-learn-to-be-the-human-in-the-loop) | 5 Dec 2023 | "Invite AI to everything ... as long as you're being ethical"; "be the human in the loop" | II / III | B |
+| E19 | [AI Leadership programme](https://globalyouth.wharton.upenn.edu/programs-courses/ai-leadership) | 2026-27 | Global Youth teaches hands-on AI use | II | B |
+| E20 | [Wharton AI Advantage, Dean James](https://www.wharton.upenn.edu/ai-advantage/) | 2026 | Judgement and "above all, accountability" | III | B |
+| E21 | [WAIAI press release](https://news.wharton.upenn.edu/press-releases/2024/05/the-wharton-school-makes-strategic-investment-in-artificial-intelligence-research-and-teaching) | 29 May 2024 | Institutional AI strategy; OpenAI collaboration | III | B |
+| E22 | [Bastani et al., PNAS](https://www.pnas.org/doi/10.1073/pnas.2422633122) | 25 Jun 2025 | AI help raised practice scores, lowered test scores; students overconfident | III | A (research) |
+| E23 | [Shaw and Nave, cognitive surrender](https://magazine.wharton.upenn.edu/issues/fall-winter-2026/is-ai-hijacking-our-brains/) | Oct 2026 | Wrong AI answers adopted >80% of the time | III | A (research) |
+| E24 | [Wharton Human-AI Research](https://ai.wharton.upenn.edu/updates/the-real-barrier-to-ai-agent-adoption-isnt-technology-its-psychology/) | 7 May 2026 | Human verification weakens as agents improve | III | B |
+| E25 | [Penn CETLI](https://cetli.upenn.edu/resources/generative-ai/creating-ai-policies/), [Penn ISC](https://isc.upenn.edu/security/AI-guidance) | 2024-2026 | Permission set per instructor; treat AI like help from a person; be transparent | III | B |
+| E26 | [APA: citing generative AI, Part 1](https://apastyle.apa.org/blog/cite-generative-ai-references); [AI references](https://apastyle.apa.org/style-grammar-guidelines/references/examples/ai-references); [AI Contribution Statement Guide](https://apastyle.apa.org/instructional-aids/ai-contribution-statement.pdf) | Sep 2025; Sep 2026 | Reference the tool (company as author); describe use in the text; a contribution statement lists dates, tasks, sections, ideas used | X | A (for format) |
+| E27 | Team record: `archive/bible_2026-11-08/BIBLE.md` l.803; `keel/INSTRUCTIONS.md` I92 | 7-8 Nov 2026 | "Caplet wrote its own [IPS] with other tools" | team's own | A (for our facts) |
+
+Contradictory evidence I looked for and found: E9 and E18-E21 show real enthusiasm for AI, including AI-built
+analysis at the 2025 finale, which cuts against the view that any AI mention is dangerous. E15-E17 show an organiser
+that wants the student's own voice and has acted on AI-shaped writing, which cuts against the view that sophisticated
+AI use will be admired as such. What I could not find: any statement about AI from a Final Report reviewer, any
+example of a disqualification, or any scoring rubric beyond the five criteria.
+
+Limitations: I could not see SMApply or any logged-in competition page (the team's rule is never to use it), so any
+AI guidance posted only there is unknown to me. The page dates given by search indexes are when pages were first
+indexed; I read the current text on 29 Nov 2026.
+
+---
+
+## 4. The strongest case for each side
+
+**Position A: Wharton supports AI and may reward sophisticated, responsible use.**
+
+- Global Youth "embraces" AI and calls it "an important tool for students" (E14), runs an AI programme (E19) and has
+  told high-school readers to "invite AI to everything" (E18).
+- AI-built analysis reached the 2025 finale and was listed among what finalists "flaunted" (E9).
+- The academic director's own message, that AI runs numbers but people must decide whether to believe them (E12), is
+  almost exactly our reflection's lesson about two engines with convincing explanations. A team that lived that lesson
+  and can show it is demonstrating the judgement Wharton says it teaches (E20).
+- Criteria reward "demonstration of new knowledge" and "articulation of process" (E8). Building and then distrusting a
+  research environment is new knowledge most teams will not have.
+- Concealment is the worse failure: the rules demand that every use be recorded (E2), so a team that uses AI heavily
+  has to talk about it somewhere.
+
+**Position B: Global Youth may read heavy AI involvement as an authorship and independence problem.**
+
+- The competition's permission names only "brainstorming and idea generation" (E1). Drafting, modelling and trading
+  through AI are outside the stated permission, even if not banned.
+- Global Youth says students "must use their voice and words" (E14) and, in coursework, not to use AI "for personal
+  reflection" (E15). The reflection is exactly where an evaluator looks for the team itself.
+- In its own contest, Global Youth noticed and disliked a "generative tone" (E17). Our draft openly says we produced
+  fifty-five IPS versions of "AI slop", and its disclosure says ChatGPT helped draft and edit. A reader so primed will
+  read the report's own polished voice with suspicion.
+- Wharton's research says students using AI overrate their learning (E22) and adopt confident wrong answers (E23). A
+  long story about an AI system invites the reader to ask how much of the analysis the students themselves understand.
+- The reviewers are Wharton students (E11), most likely fluent with these tools (inference), and so perhaps better at
+  noticing machine-shaped text than the team expects (speculation).
+
+**My assessment.** A is right that AI use as such is not a mark against us, and that a lesson about verification is
+on-message. B is right that the permission is narrow, that voice is the line, and that a heavy AI narrative raises the
+bar for everything else in the report. Neither position addresses the real exposure, which is accuracy: a reflection
+that claims more human authorship than the disclosure supports. That risk exists whatever we decide about tone.
+
+---
+
+## 5. Comparative risk of presentation strategies
+
+| Strategy | What it means | Benefit to criteria | Integrity risk | Reputational risk | Page cost |
+|---|---|---|---|---|---|
+| S1 Remove the AI narrative; full disclosure on References only | Reflection about investment decisions only | Loses a real, specific learning episode; Articulation weaker | Low, if the disclosure is complete | Medium: a long AI disclosure with no word about it in the reflection can look like avoidance (inference) | Saves about 5 lines |
+| S2 Keep as is | Big W's three AI paragraphs and generic disclosure | Engaging and candid | **High**: "wrote the IPS ourselves" may be false; disclosure is too general for E2 | Medium-high: "AI slop" plus a polished voice invites doubt (inference) | 0 |
+| S3 **Shorten and re-centre (recommended)** | One paragraph on a specific AI output the team checked and overruled or adopted, who decided, and what it changed in the recommendation; detail moves to a task-by-task disclosure on the References page | Ties experience to the recommendation, as Articulation asks; shows the judgement E12 and E20 describe | Low, if every claim is true and matches the disclosure | Low-medium | Saves 2-4 lines net |
+| S4 Expand as an AI showcase | Present Keel as innovation | Some Creativity credit, possibly (speculation) | Medium: draws attention to the uses outside the stated permission | High: the reflection becomes about the tool, not Laura; contradicts "authentic team voice" | Costs a page we do not have |
+
+---
+
+## 6. Recommended approach
+
+**Team reflection.** Keep the reflection's frame (the luxury of being wrong; Laura cannot afford it) and its VT
+"copout" episode, which is in the team's own record (5 Oct). Reduce the AI material to one paragraph built on a single
+true, dated instance: an AI output that was confident and wrong (or confident and right but unproven), what the team
+did to check it, who decided, and what changed in Laura's plan. The draft already has the best candidate and does not
+use it in Big W's tab: the decision to assume waiting cash earns nothing, which moved the range from about
+$125,000-$155,000 to $95,000-$115,000 (the marked-up tab says this was "at Keel's suggestion"; Big W's tab should
+say whatever is true). This one episode does what the criteria ask (decision-making under uncertainty that "shaped
+... final recommendation") and what Wharton's leadership praises (owning a decision an AI proposed).
+
+**Financial methodology.** Describe the models as what they are: a cash-flow ledger, a Monte Carlo simulation and a
+historical replay are conventional computational finance, not generative AI. The generative-AI part is that AI wrote
+much of the code and ran it. Say that once, in the disclosure, and say what the team checked (for example, which
+figures a team member re-derived by hand or in a spreadsheet). Change the exhibit notes "our own calculations in Keel"
+to "our model (see Use of generative AI)", which is the same length and avoids implying sole authorship of AI-run
+calculations. Semifinalists present their strategies to judges (in 2025 as presentation videos, E10), and the finale
+adds five minutes of questions (E9): every number must be one a team member can explain without the tool, which is
+also Global Youth's own checklist question (E14).
+
+**AI disclosure.** Put a full contribution statement on the References page, which is outside the 9-12 page count
+(Final Report instructions: "Total, excluding References"). Organise it by task, not by tool, so a reader sees at once
+what was human and what was AI. A template is in section 9.
+
+---
+
+## 7. Critique of the current AI narrative (Big W's tab)
+
+Quoted exactly from the draft. Each item says what concern it could raise and why.
+
+1. "On 6 November, we finally put Keel's drafts aside and wrote the IPS ourselves."
+   **Highest risk.** The team's record says the IPS was written "with other tools" (E27); the marked-up tab says the
+   team "turned to Claude to help us rewrite and merge our versions of the IPS". If any AI drafted, merged or revised
+   the submitted IPS, this sentence claims sole authorship that the disclosure (E2) then contradicts. Rules E1 and E5
+   make this the sentence most likely to read as misrepresentation. Fix: say exactly what the team did ("we put Keel's
+   drafts aside, merged our own versions and rewrote them, using [tool] only to [task]") or, if it is true, keep the
+   claim and make the disclosure consistent with it.
+2. "By the fifty-fifth version of our Investment Policy Statement, we were tired, a little disillusioned and thoroughly
+   fed up with the AI slop, much of which we had enthusiastically commissioned ourselves."
+   Candid and funny, but it tells the reader that most IPS drafting was AI's for weeks, and "slop" is a word a
+   reviewer may then apply to the report (inference). The figure must also be right: Keel's IPS versions ran past
+   V60, and the marked-up tab says "more than fifty-five drafts". Suggest keeping the feeling, dropping "slop" and the
+   count, or making the count exact.
+3. "We had spent a good deal of the competition building Keel, an experimental research environment in which AI
+   agents argued with one another about investments. We were reading papers on subjects we had not known existed a
+   fortnight earlier, and acquiring, at an alarming rate, opinions on them."
+   Honest about AI agents, and the irony lands. The concern is the next line, "What, precisely, were the six of us
+   there for?", which hands the reader the authorship question without answering it. The reflection should answer it
+   in one clause, with what the six did (decided, checked, chose, placed every order).
+4. "Curiously, we had not subjected our own technology to quite the same scrutiny. Two of our modelling engines could
+   arrive at different figures, each accompanied by an exceedingly convincing explanation."
+   This is the reflection's strongest AI material and on-message with E12 and E23. It stops before the payoff: which
+   figure, how the team found out which was right, and what it changed. Without that, it reads as a complaint rather
+   than a lesson.
+5. "On another occasion, two bond quotations in WInS made considerably more sense to us before we looked at the
+   Treasury curve. We took to checking the yields ourselves before placing orders."
+   Check the word "ourselves". If the curve checks were run by an AI tool, the sentence over-claims; "we took to
+   checking quotes against the Treasury curve before every order" is true either way.
+6. "With Christmas approaching and the Australian weather growing suitably un-Christmassy, our investment committee
+   reconvened over McFlurries. Somewhere between the burgers and the chips, Ahaan asked, 'But if we get this wrong, who
+   actually loses?'"
+   Not an AI sentence, but the biggest experience-integrity risk in the section. The Ethics rule forbids invented
+   "teamwork and experiential stories" (E5). An earlier review in this doc says the scene and the quote "appear nowhere
+   in the records". If it happened, keep it and confirm Ahaan is happy to be quoted; if it is a device, recast it so
+   it is plainly the team's own question rather than a remembered scene.
+7. The Use of Generative AI paragraph: "Claude, including Claude Code (Anthropic, 2026), and ChatGPT (OpenAI, 2026)
+   were used throughout the competition to explore investment ideas, support research, develop and test financial
+   models and code, produce visualisations, and assist with drafting, editing and critical review. AI-generated
+   outputs were critically evaluated by the team, with financial assumptions, calculations and supporting evidence
+   independently verified."
+   Better than most teams will manage, but too general for "how you use it must be recorded" (E2) and for APA's
+   guidance (E26). It does not name Keel as the system, does not cover the IPS or Trading Notes, does not say which
+   sections' wording AI produced, and does not mention any AI tool used on WInS. "Independently verified" is a strong
+   claim: keep it only for what was in fact re-derived, and name it.
+8. Exhibit notes: "Source: our own calculations in Keel" (Tables 2 and 3, figures). See section 6: name the model as
+   the team's, point to the disclosure.
+9. Absent: Harry and Young are not mentioned anywhere in the reflection. Not an AI issue, but with AI agents
+   "arguing" and four students named, a reader may wonder about the other two (inference).
+
+The marked-up tab fixes items 1 and 7 in the right direction (it is specific about Claude, ChatGPT, Codex, Keel's
+zero-interest suggestion and an AI browser tool on 7 October). Its [TEAM] markers are exactly the facts only the team
+can supply.
+
+---
+
+## 8. Suggested substitutions (no net added length)
+
+Section 3 is at its limit, so each change replaces text. Estimates use about 93 characters a line.
+
+1. **Replace** the two paragraphs from "Curiously, we had not subjected our own technology ..." to "... if we had spent
+   twice as long discussing them." (about 11 lines) **with one paragraph of about 8 lines**, in the team's own words,
+   with this content (not wording): the two engines disagreed about [figure]; we [how the team settled it, who]; that
+   is how we came to assume waiting money earns nothing, which cost the building [$X] and is why the range is
+   $95,000-$115,000; we then [merged and rewrote the IPS ourselves, using AI only for ...]; "we would happily have
+   read half as many papers if we had spent twice as long discussing them". Saves about 3 lines, and connects
+   experience to recommendation (Articulation).
+2. **Replace** "What, precisely, were the six of us there for?" with a one-line answer in the same place, for example
+   what the six of you decided and checked. Neutral length.
+3. **Replace** "We took to checking the yields ourselves before placing orders." with "We took to checking every
+   quote against the Treasury curve before placing an order." Same length; true whoever ran the check.
+4. **Replace** "Source: our own calculations in Keel." with "Source: our model (see Use of generative AI)." in each
+   exhibit note. Same length.
+5. **Move** the full AI account to the References page (outside the page count) and shorten nothing in the body to
+   make room, because none is needed.
+6. **If the McFlurries scene cannot be confirmed, replace** its two sentences (about 4 lines) with a two-line opening
+   that asks the question directly in the team's voice. Saves about 2 lines.
+
+These are content directions. The wording should be the team's, for the reasons in sections 2 and 4.
+
+---
+
+## 9. Disclosure, references and attribution
+
+**APA references (format from E26).** The author is the company; the title is the tool or model; the date is the
+year of the version used.
+
+- Anthropic. (2026). *Claude* ([model name, e.g. the Claude version shown in the app]) [Large language model].
+  https://claude.ai/
+- Anthropic. (2026). *Claude Code* [AI coding agent]. https://claude.com/claude-code
+- OpenAI. (2026). *ChatGPT* ([model]) [Large language model]. https://chatgpt.com/
+- Add one entry for every other AI tool actually used (the marked-up tab names Codex and an AI browser tool; the team
+  must confirm each). Keel itself is the team's own environment, not a published tool; describe it in the statement
+  and cite the models it ran on. Repo evidence: Keel's files are labelled as made with Claude Code.
+
+**Contribution statement (template, for the References page).** APA's guide asks for dates, what the AI was asked to
+do, which sections hold its output, and how ideas were used (E26). Suggested shape, to be filled only with true facts:
+
+> **Use of generative AI.** We built Keel, a research environment of AI agents running on Claude Code (Anthropic,
+> 2026), and also used Claude (Anthropic, 2026) and ChatGPT (OpenAI, 2026). *Ideas and research (Sep-Nov 2026):*
+> Keel and Claude suggested strategies, found and summarised sources and argued for and against our choices; we read
+> [which sources] ourselves before citing them. *Models (Oct-Nov 2026):* AI wrote and ran the code for our cash-flow
+> ledger, simulations and historical tests (Tables 2-3, Figures 1-2); we re-checked [which figures, how, by whom].
+> Keel proposed, on 10 November, that no payment count on interest earned while money waits; we [debated and adopted
+> it, who]. *Trading (Oct 2026):* [tool] [what it did on WInS]; every order was decided by us and, from 7 October,
+> placed or cancelled only by Ray. *Writing:* Trading Notes: [what AI did]. IPS: [what AI did, e.g. "Claude helped
+> merge our drafts on 6-7 November; the final wording is ours"]. Final Report: [e.g. "ChatGPT suggested edits to
+> Sections 2 and 3 of our draft; we accepted, rewrote or rejected each"]. The Team Reflection was written by us
+> without AI [only if true]. Every investment decision and recommendation in this report is ours.
+
+**Attribution of specific material.** Where a sentence, table or figure in the body is substantially AI output, the
+rule says it "must be properly cited, just like any other reference source" (E1): an in-text "(Anthropic, 2026)"
+after it, as the marked-up tab does for the IPS sentence. A general statement does not by itself cover a specific
+passage. And citation does not make prohibited use permissible: if any passage is AI writing the team would rather
+not cite, the answer is to rewrite it, not to leave it uncited.
+
+---
+
+## 10. Academic integrity and verification checklist
+
+Before submission, each item answered yes by a named team member:
+
+1. Every sentence of the Team Reflection describes something that happened, and the person quoted agrees to the quote.
+2. No sentence claims the team did alone something an AI helped with ("ourselves", "our own calculations", "we wrote").
+3. The reflection and the disclosure tell the same story about the IPS, the Trading Notes and this report.
+4. Every AI tool used at any point in the competition is in the disclosure and in the References (E2).
+5. Every source cited was opened and read by a team member, and says what the report says it says (AI-found sources
+   included).
+6. Every headline figure (the range, the reserve, the shortfall test) has been re-derived once by a team member
+   outside the AI's code, or the disclosure does not say "independently verified".
+7. Every team member can explain, without notes or AI, why each holding exists and how the range was set (semifinal
+   presentation and finale questions; Global Youth checklist, E14).
+8. The final wording of the reflection is the team's; any AI-suggested wording elsewhere is either rewritten or cited.
+9. Who decided each major choice is stated or knowable: what AI proposed is separated from what the team chose.
+10. The AI material in the body fits within the page limit by substitution; the detail is on the References page.
+
+---
+
+## 11. Questions for the organisers (do not send; for the team to decide)
+
+1. Does "brainstorming and idea generation" list every permitted use, or are AI-written code for models and
+   simulations, and AI-assisted editing of a team-written draft, also permitted when disclosed?
+2. Is an AI agent that operates WInS on a team member's instruction consistent with "placing trades through the team's
+   shared WInS account"? (Only relevant if it happened; disclose it either way.)
+3. Should the record of AI use sit on the References page, and does it count toward the 12 pages?
+4. Is the Final Report the right place to record AI help on the IPS and Trading Notes, given that those forms did not
+   allow citations?
+5. How detailed should the record be: tool-level references and a statement, or chat-level references and prompts?
+6. How should a team-built multi-agent environment be cited: by the models and tools it runs on?
+
+Question 1 matters most. The rules invite it ("If at any point you are unsure about a decision or situation, please
+reach out to the Wharton Global Youth Program team for clarification", Ethics). With the deadline on Sat 5 Dec 09:00
+Sydney (Fri 4 Dec 5 pm ET), a reply may not arrive in time, so the plan above does not depend on one.
+
+---
+
+## 12. Conclusion
+
+What I believe Wharton would most value, in descending order of confidence:
+
+1. **Honesty that matches across the report** (high confidence). The rules are explicit about recording every use and
+   about invented stories, and they reserve the right to investigate.
+2. **The team's own judgement visibly in charge** (high confidence in the values, moderate in how it is scored). The
+   academic director, the dean, Global Youth's checklist and its finale judges all say the same thing in different
+   words: AI can produce, people must decide and answer for it.
+3. **The team's own voice in the reflection** (moderate confidence). Global Youth says so repeatedly and has acted on
+   AI-shaped writing in another contest.
+4. **Sophisticated AI use as a plus in itself** (low confidence). There is some evidence it is welcome (2025 finale),
+   none that it is rewarded in Final Report scoring.
+
+What remains uncertain: whether the stated permission ("brainstorming and idea generation") is meant to be exhaustive;
+how the student reviewers of Final Reports are briefed on AI; whether any logged-in SMApply page adds AI guidance;
+and whether disclosed drafting help is treated differently from undisclosed. The uncomfortable conclusion is that the
+greatest risk is not in what Keel did but in one sentence about what the team did without it. Getting that sentence
+exactly right is worth more than any change of tone.
