@@ -1,5 +1,14 @@
 # Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
 
+> **Revision 5 (Fri 4 Dec, 13:45 Sydney).** Table 2's forced rounding (revision 4) is withdrawn: Caplet rejected misrounding a
+> row. At cents the rows add to $50,000.00 each but the columns add to $442,929.58 and $57,070.42, one cent from the
+> full-precision totals ($442,929.57, $57,070.43), so cents do not cure it and add precision a 2033-2042 projection does not
+> have (APA 6.36: round "considering prospective use and statistical precision"). Keep whole dollars, totals of the
+> unrounded figures, and the note "Totals may not add due to rounding." Other answers that hour: the doc's margins are 1 in
+> (72 pt, 2.54 cm) on US Letter; APA indents the first paragraph after a heading too (its exceptions list has no such case);
+> the body's 18 pt indent shows in Docs as 0.63 cm, so the 0.5 in indent is 1.27 cm; % of Portfolio: no source is
+> definitive (Wharton's sample and Schwab use whole percents; whole percents here add to 99%), one decimal kept.
+
 > **Revision 4 (Fri 4 Dec, 13:30 Sydney): supersedes revisions 2 and 3 where they differ.** Caplet set the order of
 > sources: Wharton first, then real-world practice, then APA. Wharton's instructions require APA only for citations and the
 > References page ("Cite all sources, images, media, and generative AI use in APA format"), not for layout, so the earlier
