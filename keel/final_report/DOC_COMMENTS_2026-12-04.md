@@ -170,3 +170,18 @@ abstract is printed on the article's first page, so the page numbers are genuine
 - **Oman:** quote the building-cost clause too: "saddled with the high fixed costs that accompany building ownership".
 - **BlackRock, Bessembinder ("US" kept) and Leibowitz ("often", from "In many cases"):** fit as given.
 - **APA:** page, section or paragraph number is required with a quote and optional with a paraphrase.
+
+## All of today's replacements, in the report's voice (Fri 4 Dec, Caplet's standing rule)
+
+Every excerpt Keel offers is now written in the report's own voice. The nine replacements were posted in the thread,
+and their quotes and figures are unchanged:
+1. Viceira.
+2. Single government, adding Elton et al. (2001), DOI 10.1111/0022-1082.00324.
+3. The funds paragraph: earlier and later bonds, BlackRock, a risk of about $600 at 0.75%, IBTM's two jobs, "the
+   building would bear the difference".
+4. VT with Bessembinder.
+5. "her architect might have to settle for something more modest, but her artists would still find the lights on".
+6. "Our portfolio was everything our IPS had promised."
+7. Section 3's opening with Leibowitz.
+8. Oman.
+9. Monitoring sources.
