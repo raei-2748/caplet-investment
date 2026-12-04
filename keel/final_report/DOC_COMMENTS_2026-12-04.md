@@ -194,3 +194,17 @@ and their quotes and figures are unchanged:
   - **Keel's caution:** the last clause, that most other borrowers would be in trouble too if the Treasury stopped
     paying, is an unsourced prediction.
 - **Item 3:** "(BlackRock, 2026)" was added after the IBTM fee claim.
+
+## Section 3 headings, revised (Fri 4 Dec evening, after reading the section part by part)
+
+This supersedes the earlier two-heading advice. Each part opens as a new scene, so keep all five breaks and rename
+them to Wharton's nouns:
+1. The opening stays without a heading.
+2. "10 Januaries" becomes "The Ten-Year Operating Commitment and Operating Reserve".
+3. "From pencil to ink" becomes "What Laura Can Tell Her Co-sponsors in 2031"; Figure 1 keeps the conceit.
+4. "What remains hers to decide" becomes "The Facility Contribution and Laura's Flexibility".
+5. "Between now and 2042" becomes "What to Monitor Between Now and 2042".
+6. "Team reflection – the luxury of being wrong" becomes "Team Reflection" ("Team Reflection: The Luxury of Being
+   Wrong" is acceptable).
+
+A centred break is not advised, because APA has no such device and it drops the signposts.
