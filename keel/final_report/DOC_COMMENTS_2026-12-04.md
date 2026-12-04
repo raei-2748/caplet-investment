@@ -208,3 +208,15 @@ them to Wharton's nouns:
    Wrong" is acceptable).
 
 A centred break is not advised, because APA has no such device and it drops the signposts.
+
+## The missed comment (04:56Z) and the heading dash
+
+**The missed comment.** Ahaan, on "pay within our estimates": could it say "pay out as expected"?
+- The payout is not predetermined. The fact sheet says liquidation proceeds "are not predictable at the time of
+  investment", which is why the plan allows 0.5%.
+- Suggested sentence: "Provided her deposits arrive, the US honours its debts and the funds pay out no less than we
+  have allowed for, we can arrange just that."
+- Re-read on Fri 4 Dec evening: every other open comment anchors to text that has since been replaced.
+
+**The dash.** Keep the spaced dash, since APA says nothing on punctuating headings: "Team Reflection – The Luxury of
+Being Wrong".
