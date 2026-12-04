@@ -1,0 +1,171 @@
+# Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
+
+Asked for by Caplet (Fri 4 Dec, 11:30 Sydney): find out exactly where the $1,109.42 of "accrued interest" comes from,
+check the cash figure, and set every label in the table by (1) Wharton's instructions and sample table and (2) real-world
+practice. Suggestions only: the FINAL REPORT Google Doc was read, never edited.
+
+Code: `models/table1_2026-12-04/recon_accrued.py` (reconciliation, WInS's accrual rule, the gap to standard accrual) and
+`models/table1_2026-12-04/table1_folded.py` (the recommended table, percentages by largest remainder). Both run in a second.
+
+## 1. Sources
+
+- **WInS transaction history**, pasted by Caplet on Tue 1 Dec 2026 (thread "Assess the Final Report against the criteria").
+  For each purchase it gives quantity, price, commission and the net amount debited. The bond rows say "Settlement".
+- **WInS Open Positions and Portfolio Summary exports of 23 Oct 2026** (`../../competition/wins/2026-10-23_snapshot.md`;
+  the raw CSVs are in the project's uploads). The positions give the full-precision price paid (for example $749.54956 per
+  $1,000 face), and the summary gives the cash balance of $3,513.79 and the accrued interest of $1,285.99.
+- Wharton's Final Report instructions, Section 2 and the "Example Portfolio Table"
+  (`../../competition/official/2026_27/2026_WGY_Final_Report_Instructions.pdf`, p. 3).
+
+## 2. What the records show
+
+**Every trade was filled on 7 or 8 October (US Eastern), not on 6-7 October.** The ten Treasury holdings filled between
+09:30 and 09:38 on 7 Oct, at New York's open (00:30 Thu 8 Oct in Sydney), and VT filled at 09:31 on 8 Oct. The 6-7 Oct
+times in older Keel files (NUMBERS 8g, exhibits/specs.md) are when the orders and their trade notes were entered.
+
+**WInS records each bond purchase in two parts.** The amount column is the price times the face value plus interest accrued
+since the last coupon. The $10 commission sits in a separate column. For the ETFs, the amount is the shares times the price,
+with $25 commission beside it.
+
+| Bond (CUSIP) | Face | Price paid per $1,000 | Principal | Amount WInS debited (excl. commission) | Accrued interest charged |
+|---|---|---|---|---|---|
+| 4.750% 15-Feb-2037 (912810PT9) | $20,000 | $960.18963 | $19,203.79 | $19,336.53 | $132.74 |
+| 4.500% 15-May-2038 (912810PX0) | $20,000 | $930.76285 | $18,615.26 | $18,741.01 | $125.75 |
+| 4.375% 15-Nov-2039 (912810QD3) | $18,000 | $900.05290 | $16,200.95 | $16,507.32 | $306.37 |
+| 4.250% 15-Nov-2040 (912810QL5) | $18,000 | $877.24008 | $15,790.32 | $16,090.03 | $299.71 |
+| 3.125% 15-Nov-2041 (912810QT8) | $20,000 | $749.54956 | $14,990.99 | $15,235.86 | $244.87 |
+| **Total** | | | **$84,801.31** | **$85,910.75** | **$1,109.44** |
+
+**The accrued interest is a real charge, not a plug.** Each bond's charge is printed in WInS's own transaction record (the
+amount less the principal). The $1,109.42 in the current table is the same thing found by subtraction, and it is 2 cents off
+(section 3).
+
+**The cash is right: $3,513.79.**
+- $300,000 less the six ETF purchases ($210,375.46), the five bond purchases ($85,910.75) and the commissions ($200)
+  is $3,513.79, to the cent.
+- WInS's own Portfolio Summary of 23 Oct shows a cash balance of $3,513.79. That was before any income arrived, so it is a
+  direct reading of the cash left from the $300,000.
+- Today's balance of $5,238.68 adds the November income: fund distributions on 2 Nov ($636.15) and coupons on 15-16 Nov
+  ($1,088.75), $1,724.90 in all. $5,238.68 less $1,724.90 is $3,513.78. The 1 cent is WInS rounding: it holds cash and
+  some credits to fractions of a cent (the principal behind the five bond debits is $84,801.3144) and shows two decimals.
+  Use $3,513.79, the figure WInS itself showed before any income.
+- The income belongs to WInS's results, which Wharton excludes ("expressed using the original $300,000 ... Do not use the
+  ending market value"), so it stays out of the table.
+
+## 3. Why WInS charged $1,109.44 and the market would have charged $1,360.37
+
+**WInS's rule, found by fitting its two published figures.** WInS charges accrued interest at the coupon rate times days
+divided by 365 (actual/365). It counts from the coupon date WInS has on file, to a date two days before the trade. This rule
+reproduces both of WInS's published figures:
+- every purchase charge, to within half a cent a bond ($1,109.4384 against $1,109.4356 charged), counting to 5 Oct;
+- the $1,285.99 accrued interest on the 23 Oct Portfolio Summary, to the cent, counting to 21 Oct.
+
+WInS has two coupon dates wrong:
+- the May-2038 bond: 15 Aug rather than 15 May (already noted in `../../competition/COMPETITION.md` section 4);
+- the Nov-2039 bond: 16 May rather than 15 May. WInS also paid that bond's coupon on 16 Nov, the day after the other two
+  November coupons.
+
+**The market convention.** A Treasury bought at the open on Wed 7 Oct 2026 settles the next business day, Thu 8 Oct (T+1).
+Its accrued interest is the half-year coupon times days since the last coupon over days in the coupon period (actual/actual).
+On that basis the five bonds carry $1,360.37 of accrued interest.
+
+**The $250.93 gap, step by step (each step applied to the one before):**
+
+| Step | Effect |
+|---|---|
+| Correct the two coupon dates (almost all of it the May-2038 bond's 15 Aug) | +$229.01 |
+| Change actual/365 to actual/actual (a 184-day half-year) | -$10.91 |
+| Count to the 8 Oct settlement rather than 5 Oct | +$32.83 |
+| **Total** | **+$250.93** |
+
+The earlier figures of "about $1,349" and "$1,338" counted to 7 Oct and 6 Oct. Only 8 Oct is the settlement date.
+
+**What this means for the report.** The table records what was actually paid, so it uses WInS's $1,109.44: that is the
+figure that brings the table to $300,000 with WInS's own cash balance. A table that used $1,360.37 would not reconcile with
+any WInS figure. The note should say the interest was "charged by WInS" rather than "accrued since the last coupon", because
+for the May-2038 bond WInS's figure covers only the period from 15 Aug. Laura's real purchases would pay the market
+convention. That is a few hundred dollars that comes back at the next coupon, so no figure in Section 3 changes.
+
+## 4. Two small errors in the current table
+
+1. **Two bond amounts are a cent too high.** The Feb-2037 bond shows $19,203.80 and the Nov-2041 bond $14,991.00. These came
+   from prices rounded to three decimals in the 23 Oct snapshot ($960.190, $749.550). With WInS's full prices they are
+   $19,203.79 and $14,990.99. That is why the reconciling row reads $1,109.42 rather than $1,109.44.
+2. **The reconciling row mixes a cost with an asset.** Commissions are a cost of buying. Accrued interest is not a cost:
+   the bonds' next coupons repaid it in full (15-16 Nov for the four November bonds, 15 Feb for the Feb-2037).
+   "Fees and accrued interest", and a note saying "fees include ... accrued interest", file the interest under fees.
+   A finance-trained judge would notice.
+
+## 5. How to label the table: the calls and the reasons
+
+**Rule 1: Wharton's sample table decides the form.** It has five columns, "Ticker", "Name of Investment", "Asset Type",
+"Amount" and "% of Portfolio". It has one row per holding plus Cash, and the total is $300,000 and 100%. The instructions
+ask for "every holding" with its "amount allocated".
+
+**Rule 2: real-world practice decides anything Wharton leaves open.**
+
+| Question | Call | Why |
+|---|---|---|
+| A separate fees row, a separate accrued-interest row, one combined row, or fold both in? | **Fold both into the holding they belong to.** Each amount is the cash that went into that holding: price plus commission, plus accrued interest for the bonds. That leaves no reconciling row; eleven holdings and cash come to $300,000. | (a) Wharton's sample has no fee or interest row, and neither is a holding. (b) Real practice adds commissions to a holding's cost: brokers' cost basis includes them, as IRS Publication 551 sets out ("the purchase price plus any costs of purchase, such as commissions"). (c) Accrued interest belongs with its bond. Custodian holdings reports show it next to the bond, and the GIPS standards require accrued income to be included in the value of fixed-income holdings. Tax basis keeps it separate (IRS Publication 550), but Wharton puts Laura's taxes out of scope, and this is an allocation table, not a tax report. (d) Each amount then equals the debit in WInS's transaction history plus its commission, so every figure traces to one WInS line. |
+| "Fees" or "commissions"? | "Commissions", only in the note. | WInS's column and Wharton's trading rules call the $25 and $10 charges commissions. "Fees" usually means a fund's running costs, such as the 0.07% expense ratios. |
+| What to call the interest? | "Accrued interest", in the note. | It is the market's term, and the one on WInS's Portfolio Summary. "Bond interest charged at purchase" is plain English for the same thing and need not appear. |
+| Say what the accrued interest was on? | Yes: "on the five Treasury bonds", in the note. | Folding puts each bond's interest in its own row, so the note need only say where it is. |
+| Asset types | **ETF, Treasury Bond, Cash**: Wharton's own words, applied exactly. | Wharton's sample lists a stock fund (VOO) as "ETF" and a Treasury as "Treasury Bond". So the column holds the type of security, not the asset class. "Bond ETF" and "Stock ETF" are informal: issuers class these funds as fixed income and equity, not as "bond ETF" or "stock ETF". The names already say "Term Treasury ETF" and "Total World Stock ETF", and the Treasury subtotal shows the split. All five bonds are Treasury bonds in Treasury's own sense: each was issued as a 30-year bond (CUSIP prefix 912810). |
+| The identifier column | Header "Ticker / CUSIP". Tickers for the six ETFs, CUSIPs for the five bonds. | Wharton asks for a "ticker or identifier". CUSIP is the standard identifier for a US Treasury, and "Symbol/CUSIP" is a standard column header on US brokerage statements. WInS's own codes (for example B-T-4.500-15052038) are internal to the simulator. Wharton's "532281" is not a CUSIP and cannot be traced. |
+| Bond names | **"T-Bond 4.750% 15-Feb-2037"**, Wharton's form exactly. | Wharton's sample row is one of Caplet's own bonds, written this way. A Treasury is known by its coupon and full maturity date, and "Feb 2037" drops the day. |
+| Other headers | "Name of Investment", "Asset Type", "Amount", "% of Portfolio", as Wharton prints them. | The current headers ("Investment", "Type", "Allocation", "Weight") are good English, but Wharton's are the ones its judges will look for. |
+| Keep the "Intended role" column? | Yes, the team's choice. | Wharton asks for the "intended roles of the most important holdings", and the column answers that at a glance. It is extra, not a departure. |
+| Subtotal row | Keep one: "U.S. Treasury holdings", $269,936.60, 89.98%. | Real holdings reports subtotal by asset class. The one subtotal the strategy needs is the Treasuries. |
+| Cash row | N/A / Cash / Cash / $3,513.79 / 1.17% | Exactly as Wharton's sample, at the cash left from the $300,000. |
+| Percentages | Two decimals, rounded by largest remainder so that they add to exactly 100.00%. | The total must show 100%. Two decimals let every weight trace back to its dollar amount. |
+
+## 6. The recommended table
+
+**Table 1 – Final WInS portfolio, at cost on the original $300,000**
+
+| Ticker / CUSIP | Name of Investment | Asset Type | Amount | % of Portfolio | Intended role |
+|---|---|---|---|---|---|
+| IBTM | iShares iBonds Dec 2032 Term Treasury ETF | ETF | $97,514.95 | 32.50% | 2033 payment and facility floor |
+| IBTO | iShares iBonds Dec 2033 Term Treasury ETF | ETF | $23,433.64 | 7.81% | 2034 payment |
+| IBTP | iShares iBonds Dec 2034 Term Treasury ETF | ETF | $22,180.30 | 7.39% | 2035 payment |
+| IBTQ | iShares iBonds Dec 2035 Term Treasury ETF | ETF | $20,998.24 | 7.00% | 2036 payment |
+| IBTR | iShares iBonds Dec 2036 Term Treasury ETF | ETF | $19,848.72 | 6.62% | 2037 payment |
+| 912810PT9 | T-Bond 4.750% 15-Feb-2037 | Treasury Bond | $19,346.53 | 6.45% | 2038 payment |
+| 912810PX0 | T-Bond 4.500% 15-May-2038 | Treasury Bond | $18,751.01 | 6.25% | 2039 payment |
+| 912810QD3 | T-Bond 4.375% 15-Nov-2039 | Treasury Bond | $16,517.32 | 5.51% | 2040 payment |
+| 912810QL5 | T-Bond 4.250% 15-Nov-2040 | Treasury Bond | $16,100.03 | 5.37% | 2041 payment |
+| 912810QT8 | T-Bond 3.125% 15-Nov-2041 | Treasury Bond | $15,245.86 | 5.08% | 2042 payment |
+| | U.S. Treasury holdings | | $269,936.60 | 89.98% | |
+| VT | Vanguard Total World Stock ETF | ETF | $26,549.61 | 8.85% | Facility growth and flexibility |
+| N/A | Cash | Cash | $3,513.79 | 1.17% | Liquidity |
+| **Total** | | | **$300,000.00** | **100.00%** | |
+
+*Note.* Amounts are the cash paid for each holding on 7–8 October 2026, including commissions ($25 per ETF trade,
+$10 per bond trade) and, on the five Treasury bonds, $1,109.44 of accrued interest charged by WInS.
+
+**Line cost.** One row fewer than the current table. The note is about the same length as the current one. The table is
+single-spaced, so Section 2 gains about one line.
+
+**Two figures in Section 2's text change with it:**
+- "89.55% of our WInS portfolio was in US government debt" becomes **89.98%**;
+- "they accounted for 61.28% of our portfolio" becomes **61.32%**.
+Neither number appears anywhere else in the report. For the Treasury bonds alone the figure is 28.66% (it was 28.27%).
+
+**If the team keeps separate rows instead.** The second-best form keeps the holdings at price paid and puts the rest in two
+rows that do not mix a cost with an asset:
+- "Accrued interest (on the five Treasury bonds)", asset type Treasury Bond, $1,109.44, 0.37%;
+- "Commissions (11 trades)", asset type N/A, $200.00, 0.07%.
+Correct the two bond amounts to $19,203.79 and $14,990.99, and keep the existing weights. This form is still defensible, but
+it adds a row, and neither added row is a holding.
+
+## 7. What would need WInS (nothing does)
+
+Nothing in the recommended table needs another WInS reading. If anyone wants to see WInS's coupon dates for themselves,
+the May-2038 bond's record in WInS's bond detail or quote page should show a last coupon of 15 Aug 2026. The transaction
+history already shows the Nov-2039 coupon paid on 16 Nov.
+
+## 8. Files that still quote the old figures
+
+NUMBERS 8g (its table, its $1,109.42 and its "6-7 Oct"), `exhibits/specs.md`, `exhibits/tables.md`,
+`voice/FACTS_PLAIN.md` and `drafts/session/NUMBERS_EXTRACT.md` predate this investigation. They are history; this file
+supersedes them for Table 1. A note at the head of 8g points here.
