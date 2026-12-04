@@ -114,3 +114,24 @@ part of it doesn't hold: data and fund terms taken from a source still need a ci
    - Table 2 and Figure 1: drop "Source: Team calculations". An author's own analysis needs no source line.
    - Table 3: keep J.P. Morgan and Shiller. Change "Treasury curve (6 November 2026)" to "U.S. Department of the
      Treasury (n.d.)".
+
+## The scale of the iBond funds' risk (Fri 4 Dec, Caplet asked)
+
+**"About $450" is not the funds' risk to the payments.** It is the most the 2031 top could fall short at 0.75% fund
+costs ($447, sensitivity audit 29 Nov).
+
+**On the ten payments, at the same 0.75% case** (with nothing earned on waiting cash and the 0.15% cash fee):
+- $593 short in all (2036-37), about 0.26% of the $228,981 the five funds pay towards them;
+- about $25 short without the fee;
+- nothing short at forward rates.
+
+**The record:**
+- The fee is 0.07% (fact sheet, read today).
+- Since launch, IBTM has returned 0.39% a year against its index's 0.43% (fact sheet).
+- The five closed funds paid within 0.066% of their last market price, 10 to 29 days before 1 January (card Q3c).
+
+**Draft text (cites only BlackRock, 2026):**
+> The uncertainty is small. Each fund holds Treasuries maturing in its year and pays out in December, weeks before
+> Laura needs the money, and since its launch IBTM has trailed its index by less than its 0.07% fee (BlackRock, 2026).
+> We allow for each fund paying 0.5% less than its Treasuries; even at 0.75%, the ten payments would fall short by
+> about $600 in all, a quarter of one per cent of what the funds pay towards them.
