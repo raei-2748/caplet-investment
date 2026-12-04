@@ -1,5 +1,49 @@
 # Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
 
+> **Revision 4 (Fri 4 Dec, 13:30 Sydney): supersedes revisions 2 and 3 where they differ.** Caplet set the order of
+> sources: Wharton first, then real-world practice, then APA. Wharton's instructions require APA only for citations and the
+> References page ("Cite all sources, images, media, and generative AI use in APA format"), not for layout, so the earlier
+> statement that "Wharton requires APA format" for the table was wrong. Checked independently the same hour.
+> - Header row as Wharton's sample, title case: "Ticker or Identifier" (Wharton's text: "ticker or identifier"; the sample's
+>   header is "Ticker"), "Name of Investment", "Asset Type", "Amount", "% of Portfolio". "Ticker/CUSIP" (a blend) is dropped.
+>   Fidelity prints "Symbol/CUSIP" only in its activity tables; its holdings show "APPLE INC (AAPL)" and bonds "CUSIP: ...";
+>   Schwab's holdings show "CUSIP:" for Treasury notes.
+> - Accrued interest row: "Accrued Interest Paid", Schwab's own term ("interest paid during the purchase of a bond (or
+>   bonds)"). Schwab's "Total Accrued Interest for US Treasuries" is interest accrued but not yet received, a different thing.
+>   Asset Type "Treasury Bond": Schwab files accrued interest inside its US Treasuries section. Ticker "N/A".
+> - Commissions inside each holding (Schwab: cost basis "including applicable commissions, fees, and adjustments"; E*TRADE;
+>   IRS Pub 551); accrued interest separate (E*TRADE: "not part of the bond's cost basis"; Schwab lists it apart).
+> - Order: the five iBonds funds, the five bonds, accrued interest paid directly under them (where Schwab puts it), VT, cash
+>   last (Wharton's sample). No subtotal: Wharton's sample has none; Schwab and Fidelity subtotal by holding type, and neither
+>   groups ETFs with bonds, so the FR tab's "Treasury subtotal" matches no source.
+> - Alignment as Wharton's sample: first two columns left, last three centred; Total row bold.
+> - Note under Table 1: "Note. Amounts include commissions of $25 per ETF trade and $10 per bond trade. Accrued interest paid
+>   is the interest charged with the bond purchases for the period before purchase." No abbreviation list (Wharton's sample
+>   defines none; APA 7.15 would).
+> - Table 2: rows rounded normally add to $442,929 and $57,071. Largest remainder changes only 2037 ($44,269 and $5,731, each
+>   $0.72 from its unrounded value; NUMBERS 8zb 44,268.28 and 5,731.72), so every row adds to $50,000 and the columns to
+>   $442,930 and $57,070, the text's "$57,070". Drop "Unrounded totals." The alternative is industry's note "Totals may not
+>   add due to rounding" (Pennsylvania's Annual Financial Information, Fidelity statements).
+> - No Final Report template exists. The only formatted Wharton sample is page 4-6 of the original IPS instructions
+>   (withdrawn when the IPS became a form): a centred title page and a placeholder body.
+>
+> | Ticker or Identifier | Name of Investment | Asset Type | Amount | % of Portfolio |
+> |---|---|---|---|---|
+> | IBTM | iShares iBonds Dec 2032 Term Treasury ETF | ETF | $97,514.95 | 32.5% |
+> | IBTO | iShares iBonds Dec 2033 Term Treasury ETF | ETF | $23,433.64 | 7.8% |
+> | IBTP | iShares iBonds Dec 2034 Term Treasury ETF | ETF | $22,180.30 | 7.4% |
+> | IBTQ | iShares iBonds Dec 2035 Term Treasury ETF | ETF | $20,998.24 | 7.0% |
+> | IBTR | iShares iBonds Dec 2036 Term Treasury ETF | ETF | $19,848.72 | 6.6% |
+> | 912810PT9 | T-Bond 4.750% 15-Feb-2037 | Treasury Bond | $19,213.79 | 6.4% |
+> | 912810PX0 | T-Bond 4.500% 15-May-2038 | Treasury Bond | $18,625.26 | 6.2% |
+> | 912810QD3 | T-Bond 4.375% 15-Nov-2039 | Treasury Bond | $16,210.95 | 5.4% |
+> | 912810QL5 | T-Bond 4.250% 15-Nov-2040 | Treasury Bond | $15,800.32 | 5.3% |
+> | 912810QT8 | T-Bond 3.125% 15-Nov-2041 | Treasury Bond | $15,000.99 | 5.0% |
+> | N/A | Accrued Interest Paid | Treasury Bond | $1,109.44 | 0.4% |
+> | VT | Vanguard Total World Stock ETF | ETF | $26,549.61 | 8.8% |
+> | N/A | Cash | Cash | $3,513.79 | 1.2% |
+> | **Total** | | | **$300,000.00** | **100.0%** |
+
 > **Revision 3 (Fri 4 Dec, 12:45 Sydney): final review; the table in revision 2 stands unchanged.** An independent re-check
 > re-derived every amount and percentage from the WInS export and re-read every quoted rule: no errors. What it added:
 > - Wharton's sample "532281" for the May-2038 bond is not its CUSIP (TreasuryDirect: 912810PX0) and not its WInS symbol
