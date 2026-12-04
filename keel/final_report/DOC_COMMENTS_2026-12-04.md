@@ -220,3 +220,14 @@ A centred break is not advised, because APA has no such device and it drops the 
 
 **The dash.** Keep the spaced dash, since APA says nothing on punctuating headings: "Team Reflection – The Luxury of
 Being Wrong".
+
+## Does $339,162 double count the $2,388? (Fri 4 Dec, evening)
+
+Recomputed from the register (NUMBERS.md lines 1201, 2708, 2715, 3179). No double count:
+
+- The $442,930 that Table 2 says the ladder pays is what the **complete** original ladder pays, including the $2,287 of IBTM bought in Jan 2028 with the $2,388 (the 2033 lot, line 2708). So the $57,070 is the gap left after the finished ladder, not after the $300,000 alone.
+- Two purchases, two sets of receipts: $300,000 + $2,388 buy the ladder that pays $442,930; $36,774 buys the extra Treasuries that pay $57,070. In $339,162, out $500,000.
+- The reinvestment test does apply to the $2,388 piece and was applied: IBTM's 2033 lot pays $47,338 if waiting cash earns nothing, $47,101 after the 0.5% margin (Table 2's 2033 row); the $2,899 missing in that row includes that piece's share, and the extra Treasuries cover it.
+- The extra Treasuries cost less than they pay because their coupons and principal exceed their price.
+
+Suggested sentence (report's voice): "Even the original ladder, it turned out, cost a little more than Laura's first deposit, so $2,388 of her second would go to finishing it; finished, it would pay $442,930 of the $500,000. The remaining $57,070 would take a further $36,774 of Treasuries, so that Laura would invest $339,162 in those ten Januaries in all."
