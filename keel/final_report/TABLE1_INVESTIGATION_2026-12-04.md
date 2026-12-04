@@ -86,7 +86,7 @@ any WInS figure. The note should say the interest was "charged by WInS" rather t
 for the May-2038 bond WInS's figure covers only the period from 15 Aug. Laura's real purchases would pay the market
 convention. That is a few hundred dollars that comes back at the next coupon, so no figure in Section 3 changes.
 
-## 4. Two small errors in the current table
+## 4. Two small errors in the current tables (both tabs)
 
 1. **Two bond amounts are a cent too high.** The Feb-2037 bond shows $19,203.80 and the Nov-2041 bond $14,991.00. These came
    from prices rounded to three decimals in the 23 Oct snapshot ($960.190, $749.550). With WInS's full prices they are
@@ -96,55 +96,105 @@ convention. That is a few hundred dollars that comes back at the next coupon, so
    "Fees and accrued interest", and a note saying "fees include ... accrued interest", file the interest under fees.
    A finance-trained judge would notice.
 
-## 5. How to label the table: the calls and the reasons
+## 5. Every column and every cell: the calls and the reasons
+
+This section works from Caplet's rewritten table in the doc's "Portfolio table" tab, which has five columns: Symbol, Name of
+investment, Asset type, Amount and % of portfolio.
 
 **Rule 1: Wharton's sample table decides the form.** It has five columns, "Ticker", "Name of Investment", "Asset Type",
 "Amount" and "% of Portfolio". It has one row per holding plus Cash, and the total is $300,000 and 100%. The instructions
-ask for "every holding" with its "amount allocated".
+ask for each holding's "ticker or identifier, name, asset type, amount allocated, and percentage of the portfolio".
 
 **Rule 2: real-world practice decides anything Wharton leaves open.**
+
+### The first column: "Symbol", "Ticker" or something else?
+
+Caplet is right that "Ticker" is inaccurate for the bonds.
+- A ticker is an exchange trading symbol. ETFs have one; US Treasury bonds trade over the counter and do not.
+- A Treasury is identified by its CUSIP. Treasury's own auction records use it, and so does every US broker.
+- "Symbol" is no better. The B-T-4.750-15022037 codes are symbols that only WInS uses. They also repeat the coupon and
+  maturity already in the name, so they identify nothing the name does not.
+
+**Call:** the header is **"Ticker / CUSIP"**, with tickers for the six ETFs and CUSIPs for the five bonds.
+- Wharton's own instruction says "ticker or identifier". Its sample header says "Ticker", but under it the bond carries a
+  number, not a ticker.
+- "Symbol/CUSIP" is a standard column header on US brokerage statements. "Ticker / CUSIP" keeps Wharton's word and names
+  the identifier the bonds actually have.
+- Wharton's "532281" is not a CUSIP and cannot be traced, so it is not a model to copy.
+
+### The other headers
+
+**Call:** **"Name of Investment", "Asset Type", "Amount", "% of Portfolio"**, in Wharton's title case. The tab's sentence
+case ("Name of investment") is the one difference from Wharton's sample, and nothing is gained by it.
+
+### Names
+
+| Holding | Tab now | Call | Why |
+|---|---|---|---|
+| The five iBond funds | "iShares iBonds Dec 2032 Term Treasury ETF" and so on | Keep | These are the funds' legal names, exactly as the issuer and WInS write them. |
+| VT | "Vanguard Total World Stock ETF" | Keep | The fund's legal name. |
+| The five bonds | "4.750% Treasury, Feb 2037" and so on | **"T-Bond 4.750% 15-Feb-2037"**, in Wharton's form exactly | Wharton's sample row is one of Caplet's own bonds, written this way, and it matches WInS's description. A Treasury is known by its coupon and full maturity date, and "Feb 2037" drops the day. |
+| Cash | "Cash" | Keep | As Wharton's sample. |
+
+### Asset types
+
+| Tab now | Call | Why |
+|---|---|---|
+| Bond ETF (the five iBond funds) | **ETF** | Wharton's sample lists a stock fund (VOO) as plain "ETF". So the column holds the type of security, not what the fund owns. "Bond ETF" and "Stock ETF" are informal: issuers class these funds as fixed income and equity, not as "bond ETF" or "stock ETF". The names already say "Term Treasury ETF" and "Total World Stock ETF", so no reader loses the distinction, and the text gives the 89.98% in Treasuries. |
+| Stock ETF (VT) | **ETF** | The same reason. |
+| Treasury Bond (the five bonds) | Keep | Wharton's word, and Treasury's own: each was issued as a 30-year bond (CUSIP prefix 912810). |
+| Cash | Keep | As Wharton's sample. |
+| "–" (fees and accrued interest) | Row removed | See the next part. |
+
+### Commissions and accrued interest
 
 | Question | Call | Why |
 |---|---|---|
 | A separate fees row, a separate accrued-interest row, one combined row, or fold both in? | **Fold both into the holding they belong to.** Each amount is the cash that went into that holding: price plus commission, plus accrued interest for the bonds. That leaves no reconciling row; eleven holdings and cash come to $300,000. | (a) Wharton's sample has no fee or interest row, and neither is a holding. (b) Real practice adds commissions to a holding's cost: brokers' cost basis includes them, as IRS Publication 551 sets out ("the purchase price plus any costs of purchase, such as commissions"). (c) Accrued interest belongs with its bond. Custodian holdings reports show it next to the bond, and the GIPS standards require accrued income to be included in the value of fixed-income holdings. Tax basis keeps it separate (IRS Publication 550), but Wharton puts Laura's taxes out of scope, and this is an allocation table, not a tax report. (d) Each amount then equals the debit in WInS's transaction history plus its commission, so every figure traces to one WInS line. |
-| "Fees" or "commissions"? | "Commissions", only in the note. | WInS's column and Wharton's trading rules call the $25 and $10 charges commissions. "Fees" usually means a fund's running costs, such as the 0.07% expense ratios. |
-| What to call the interest? | "Accrued interest", in the note. | It is the market's term, and the one on WInS's Portfolio Summary. "Bond interest charged at purchase" is plain English for the same thing and need not appear. |
-| Say what the accrued interest was on? | Yes: "on the five Treasury bonds", in the note. | Folding puts each bond's interest in its own row, so the note need only say where it is. |
-| Asset types | **ETF, Treasury Bond, Cash**: Wharton's own words, applied exactly. | Wharton's sample lists a stock fund (VOO) as "ETF" and a Treasury as "Treasury Bond". So the column holds the type of security, not the asset class. "Bond ETF" and "Stock ETF" are informal: issuers class these funds as fixed income and equity, not as "bond ETF" or "stock ETF". The names already say "Term Treasury ETF" and "Total World Stock ETF", and the Treasury subtotal shows the split. All five bonds are Treasury bonds in Treasury's own sense: each was issued as a 30-year bond (CUSIP prefix 912810). |
-| The identifier column | Header "Ticker / CUSIP". Tickers for the six ETFs, CUSIPs for the five bonds. | Wharton asks for a "ticker or identifier". CUSIP is the standard identifier for a US Treasury, and "Symbol/CUSIP" is a standard column header on US brokerage statements. WInS's own codes (for example B-T-4.500-15052038) are internal to the simulator. Wharton's "532281" is not a CUSIP and cannot be traced. |
-| Bond names | **"T-Bond 4.750% 15-Feb-2037"**, Wharton's form exactly. | Wharton's sample row is one of Caplet's own bonds, written this way. A Treasury is known by its coupon and full maturity date, and "Feb 2037" drops the day. |
-| Other headers | "Name of Investment", "Asset Type", "Amount", "% of Portfolio", as Wharton prints them. | The current headers ("Investment", "Type", "Allocation", "Weight") are good English, but Wharton's are the ones its judges will look for. |
-| Keep the "Intended role" column? | Yes, the team's choice. | Wharton asks for the "intended roles of the most important holdings", and the column answers that at a glance. It is extra, not a departure. |
-| Subtotal row | Keep one: "U.S. Treasury holdings", $269,936.60, 89.98%. | Real holdings reports subtotal by asset class. The one subtotal the strategy needs is the Treasuries. |
-| Cash row | N/A / Cash / Cash / $3,513.79 / 1.17% | Exactly as Wharton's sample, at the cash left from the $300,000. |
-| Percentages | Two decimals, rounded by largest remainder so that they add to exactly 100.00%. | The total must show 100%. Two decimals let every weight trace back to its dollar amount. |
+| "Fees" or "commissions"? | **"Commissions"**, only in the note. | WInS's column and Wharton's trading rules call the $25 and $10 charges commissions. "Fees" usually means a fund's running costs, such as the 0.07% expense ratios. |
+| What to call the interest? | **"Accrued interest"**, in the note. | It is the market's term, and the one on WInS's Portfolio Summary. |
+| Say what the accrued interest was on? | Yes: **"on the five Treasury bonds"**, in the note. | Folding puts each bond's interest in its own row, so the note need only say where it is. |
+
+### Amounts, percentages and the total
+
+| Item | Tab now | Call | Why |
+|---|---|---|---|
+| Amounts | Cents | Keep cents | The amounts are exact records, and cents let any reader trace them to WInS. |
+| Percentages | One decimal | **Two decimals**, rounded by largest remainder so that they add to exactly 100.00% | At one decimal a weight can be off from its amount by up to 0.05 points ($150), and the total only reaches 100.0% because the rounding happens to balance. Two decimals let each weight trace back to its dollar amount. Wharton's sample uses whole numbers only because its amounts are round. |
+| Total | "$300,000" and "100.0%" | **"$300,000.00" and "100.00%"** | The same precision as the rows above. |
+| Subtotals | None | None | Wharton's sample has none, and the text already gives the Treasury share. |
+
+### Title and note (APA 7)
+- The label "**Table 1**" goes in bold on its own line. The title goes on the next line in italic title case:
+  *Final WInS Portfolio at Cost on the Original $300,000*.
+- The note goes below the table and begins with *Note.* in italics.
 
 ## 6. The recommended table
 
-**Table 1 – Final WInS portfolio, at cost on the original $300,000**
+**Table 1**
 
-| Ticker / CUSIP | Name of Investment | Asset Type | Amount | % of Portfolio | Intended role |
-|---|---|---|---|---|---|
-| IBTM | iShares iBonds Dec 2032 Term Treasury ETF | ETF | $97,514.95 | 32.50% | 2033 payment and facility floor |
-| IBTO | iShares iBonds Dec 2033 Term Treasury ETF | ETF | $23,433.64 | 7.81% | 2034 payment |
-| IBTP | iShares iBonds Dec 2034 Term Treasury ETF | ETF | $22,180.30 | 7.39% | 2035 payment |
-| IBTQ | iShares iBonds Dec 2035 Term Treasury ETF | ETF | $20,998.24 | 7.00% | 2036 payment |
-| IBTR | iShares iBonds Dec 2036 Term Treasury ETF | ETF | $19,848.72 | 6.62% | 2037 payment |
-| 912810PT9 | T-Bond 4.750% 15-Feb-2037 | Treasury Bond | $19,346.53 | 6.45% | 2038 payment |
-| 912810PX0 | T-Bond 4.500% 15-May-2038 | Treasury Bond | $18,751.01 | 6.25% | 2039 payment |
-| 912810QD3 | T-Bond 4.375% 15-Nov-2039 | Treasury Bond | $16,517.32 | 5.51% | 2040 payment |
-| 912810QL5 | T-Bond 4.250% 15-Nov-2040 | Treasury Bond | $16,100.03 | 5.37% | 2041 payment |
-| 912810QT8 | T-Bond 3.125% 15-Nov-2041 | Treasury Bond | $15,245.86 | 5.08% | 2042 payment |
-| | U.S. Treasury holdings | | $269,936.60 | 89.98% | |
-| VT | Vanguard Total World Stock ETF | ETF | $26,549.61 | 8.85% | Facility growth and flexibility |
-| N/A | Cash | Cash | $3,513.79 | 1.17% | Liquidity |
-| **Total** | | | **$300,000.00** | **100.00%** | |
+*Final WInS Portfolio at Cost on the Original $300,000*
+
+| Ticker / CUSIP | Name of Investment | Asset Type | Amount | % of Portfolio |
+|---|---|---|---|---|
+| IBTM | iShares iBonds Dec 2032 Term Treasury ETF | ETF | $97,514.95 | 32.50% |
+| IBTO | iShares iBonds Dec 2033 Term Treasury ETF | ETF | $23,433.64 | 7.81% |
+| IBTP | iShares iBonds Dec 2034 Term Treasury ETF | ETF | $22,180.30 | 7.39% |
+| IBTQ | iShares iBonds Dec 2035 Term Treasury ETF | ETF | $20,998.24 | 7.00% |
+| IBTR | iShares iBonds Dec 2036 Term Treasury ETF | ETF | $19,848.72 | 6.62% |
+| 912810PT9 | T-Bond 4.750% 15-Feb-2037 | Treasury Bond | $19,346.53 | 6.45% |
+| 912810PX0 | T-Bond 4.500% 15-May-2038 | Treasury Bond | $18,751.01 | 6.25% |
+| 912810QD3 | T-Bond 4.375% 15-Nov-2039 | Treasury Bond | $16,517.32 | 5.51% |
+| 912810QL5 | T-Bond 4.250% 15-Nov-2040 | Treasury Bond | $16,100.03 | 5.37% |
+| 912810QT8 | T-Bond 3.125% 15-Nov-2041 | Treasury Bond | $15,245.86 | 5.08% |
+| VT | Vanguard Total World Stock ETF | ETF | $26,549.61 | 8.85% |
+| N/A | Cash | Cash | $3,513.79 | 1.17% |
+| Total | | | $300,000.00 | 100.00% |
 
 *Note.* Amounts are the cash paid for each holding on 7–8 October 2026, including commissions ($25 per ETF trade,
 $10 per bond trade) and, on the five Treasury bonds, $1,109.44 of accrued interest charged by WInS.
 
-**Line cost.** One row fewer than the current table. The note is about the same length as the current one. The table is
-single-spaced, so Section 2 gains about one line.
+**Line cost.** One row fewer than the tab's table. The note is about two lines, single-spaced.
 
 **Two figures in Section 2's text change with it:**
 - "89.55% of our WInS portfolio was in US government debt" becomes **89.98%**;
