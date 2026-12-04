@@ -1,5 +1,48 @@
 # Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
 
+> **Revision 3 (Fri 4 Dec, 12:45 Sydney): final review; the table in revision 2 stands unchanged.** An independent re-check
+> re-derived every amount and percentage from the WInS export and re-read every quoted rule: no errors. What it added:
+> - Wharton's sample "532281" for the May-2038 bond is not its CUSIP (TreasuryDirect: 912810PX0) and not its WInS symbol
+>   (B-T-4.500-15052038). The only public uses of 532281 found are HCL Technologies' BSE scrip code and a NAICS code. It
+>   is a placeholder or an error, so it sets no format to copy. The CUSIP is the Treasury's own identifier for the bond.
+> - Fidelity's guide heads the column "Symbol/ CUSIP" but shows no bond example, so "brokers show bonds by CUSIP" is not
+>   claimed from it.
+> - WInS's accrued interest for the May-2038 bond counts from 15 Aug (WInS's wrong coupon date), so the note says
+>   "the interest WInS charged", never "interest since the last coupon".
+>
+> Titles (APA: number bold, title on the next line in italic title case; Wharton names no table except its "Example
+> Portfolio Table", so titles use Wharton's own words where they fit):
+> - Table 1: *Final WInS Portfolio, Expressed Using the Original $300,000 Investment* (Wharton's two phrases). Short option:
+>   *Final WInS Portfolio*.
+> - Table 2: *Funding of the Ten-Year Operating Commitment* (Wharton's term). Current *Annual Operating Payments* is accurate.
+> - Table 3: keep *Projected Facility Proceeds by December 2032*. Wharton's "facility contribution" does not fit: the
+>   simulated medians exceed the top Laura would commit, so the table shows money available, not her contribution.
+> - Figure 1: bold "Figure 1" above the image, italic title-case title under it, *Note.* below. Drop "Source: Team
+>   calculations" from every table and figure: APA credits a source only for borrowed or adapted material or data.
+>
+> Notes (APA 7.14: "Note" italic followed by a period, the note itself in roman type; "Include table notes only as needed";
+> 7.15: define abbreviations in the table or its note even if defined in the text):
+> - Table 1 needs one: *Note.* Amounts are purchase costs, including commissions of $25 per ETF trade and $10 per bond
+>   trade. Accrued interest is the interest WInS charged on the bonds at purchase; it is not part of their cost. CUSIP =
+>   Committee on Uniform Securities Identification Procedures; ETF = exchange-traded fund; N/A = not applicable; T-Bond =
+>   Treasury bond; WInS = Wharton Investment Simulator.
+> - Table 2 keeps its assumptions and "totals are sums of unrounded figures" (net receipts add to $442,929 against
+>   $442,930 shown).
+> - Table 3: "Sources: ... Treasury curve (6 November 2026) and team calculations" becomes "Data are from J.P. Morgan Asset
+>   Management (2026), Shiller (n.d.) and U.S. Department of the Treasury (2026)", matching the reference list.
+>
+> The rest of the doc against APA (FINAL REPORT tab as read Fri 4 Dec):
+> - Level 1 headings centred, bold, title case: "Portfolio Implementation", "Integrated Recommendation and Reflection",
+>   "References" (all three are left-aligned, the first two in sentence case).
+> - Level 2 headings flush left, bold, not italic: all five are bold italic, which is APA's Level 3.
+> - Body paragraphs: first-line indent 0.5 in (49 are at 0.25 in); no extra space before or after; left-aligned, ragged right.
+> - References: hanging indent 0.5 in (the entries have a first-line indent instead).
+> - Notes: only "Note." italic (all three notes are italic throughout).
+> - Wharton wins where it is explicit: page numbers bottom left (APA: top right); title page contents per Wharton.
+> - Sources conflict: APA double-spaces table numbers, titles and notes; Wharton lets "tables and graphics" be single-spaced
+>   for readability. APA centres numbers; statements right-align them. Picks: double-space titles and notes unless pages
+>   run short; right-align Amount and % of portfolio.
+
 > **Revision 2 (Fri 4 Dec, 12:15 Sydney): supersedes sections 5 and 6 below.** Caplet asked for every call to be checked
 > against sources, not preference. Three calls changed:
 > - **Accrued interest gets its own row; it is not folded into the bonds.** E*TRADE's statement guide says accrued interest
