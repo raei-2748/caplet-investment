@@ -1,5 +1,41 @@
 # Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
 
+> **Revision 2 (Fri 4 Dec, 12:15 Sydney): supersedes sections 5 and 6 below.** Caplet asked for every call to be checked
+> against sources, not preference. Three calls changed:
+> - **Accrued interest gets its own row; it is not folded into the bonds.** E*TRADE's statement guide says accrued interest
+>   paid "is part of the total transaction cost but not part of the bond's cost basis". Schwab and Fidelity statements show
+>   it on a separate line or in a separate column beside each bond. Commissions do go into each holding: E*TRADE's total cost
+>   includes "commissions and fees ... and excluding accrued interest", and so does IRS Publication 551.
+> - **Sentence case, as Caplet's tab had it.** APA 7 (apastyle.apa.org, "Table setup"; Publication Manual 7.12-7.13) says to
+>   centre column headings in sentence case and to use sentence case for word entries in the body. Wharton requires APA
+>   format, and its sample table is "for illustrative purposes only".
+> - **One decimal, as Caplet's tab had it.** APA (6.36, 7.13) gives no rule for percentages; it says "round as much as
+>   possible" and carry comparable values to the same places. At one decimal every weight rounds normally and the column
+>   adds to exactly 100.0%. At two decimals normal rounding adds to 99.99%, and IBTM would need forcing to 32.51% against
+>   its true 32.505%. The text then reads 90.0% (ten Treasury holdings plus their accrued interest, $269,936.60) and
+>   61.3% (five iBond funds, $183,975.85).
+>
+> Header "Ticker/CUSIP": Fidelity and Schwab statements head the column "Symbol/CUSIP", where "symbol" means the ticker symbol
+> and CUSIP covers securities without one. Wharton's word is "Ticker". ETFs also have CUSIPs, but statements and Wharton's
+> sample show the ticker when one exists.
+>
+> | Ticker/CUSIP | Name of investment | Asset type | Amount | % of portfolio |
+> |---|---|---|---|---|
+> | IBTM | iShares iBonds Dec 2032 Term Treasury ETF | ETF | $97,514.95 | 32.5% |
+> | IBTO | iShares iBonds Dec 2033 Term Treasury ETF | ETF | $23,433.64 | 7.8% |
+> | IBTP | iShares iBonds Dec 2034 Term Treasury ETF | ETF | $22,180.30 | 7.4% |
+> | IBTQ | iShares iBonds Dec 2035 Term Treasury ETF | ETF | $20,998.24 | 7.0% |
+> | IBTR | iShares iBonds Dec 2036 Term Treasury ETF | ETF | $19,848.72 | 6.6% |
+> | 912810PT9 | T-Bond 4.750% 15-Feb-2037 | Treasury bond | $19,213.79 | 6.4% |
+> | 912810PX0 | T-Bond 4.500% 15-May-2038 | Treasury bond | $18,625.26 | 6.2% |
+> | 912810QD3 | T-Bond 4.375% 15-Nov-2039 | Treasury bond | $16,210.95 | 5.4% |
+> | 912810QL5 | T-Bond 4.250% 15-Nov-2040 | Treasury bond | $15,800.32 | 5.3% |
+> | 912810QT8 | T-Bond 3.125% 15-Nov-2041 | Treasury bond | $15,000.99 | 5.0% |
+> | N/A | Accrued interest on Treasury bonds | Accrued interest | $1,109.44 | 0.4% |
+> | VT | Vanguard Total World Stock ETF | ETF | $26,549.61 | 8.8% |
+> | N/A | Cash | Cash | $3,513.79 | 1.2% |
+> | Total | | | $300,000.00 | 100.0% |
+
 Asked for by Caplet (Fri 4 Dec, 11:30 Sydney): find out exactly where the $1,109.42 of "accrued interest" comes from,
 check the cash figure, and set every label in the table by (1) Wharton's instructions and sample table and (2) real-world
 practice. Suggestions only: the FINAL REPORT Google Doc was read, never edited.
