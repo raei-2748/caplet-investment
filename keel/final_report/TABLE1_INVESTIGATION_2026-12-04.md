@@ -6,7 +6,7 @@
 > so it is not a Treasury bond and not part of the bond's cost (E*TRADE, Schwab). Fund schedules of investments put such
 > items after the investments ("Other Assets, Less Liabilities", then "Net Assets 100.0%", iShares Trust), and Wharton's
 > sample puts its own non-investment line, Cash, last with Ticker "N/A". So the row becomes
-> "N/A | Accrued interest receivable | Receivable | $1,109.44 | 0.4%", placed last, after Cash. Folding it into the bonds is
+> "N/A | Accrued interest receivable | N/A | $1,109.44 | 0.4%", placed last, after Cash ("Receivable" as a type was coined; no holdings table gives this line a type, so Wharton's N/A). Label verbatim from Bank of South Carolina's balance sheet and the Treasury's ESF statements. Folding it into the bonds is
 > ruled out (it is not cost). Amounts and percentages are unchanged: $300,000.00 and 100.0%.
 
 > **Revision 5 (Fri 4 Dec, 13:45 Sydney).** Table 2's forced rounding (revision 4) is withdrawn: Caplet rejected misrounding a
