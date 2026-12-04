@@ -3179,7 +3179,7 @@ mixed, 2 not counted; all 27 scripts that assert their own figures pass, and the
 | All ten (totals of unrounded figures) | $442,930 (`own_total` 442,929.57) | $57,070 (`backstop_total` 57,070.43) | $500,000 | yes (8h) |
 | Left after the last payment | $0 (`left_after_2042` 0.00) | | | yes (8h, "nothing is left") |
 
-**Rounding.** The rounded rows add to $442,929 and $57,071; the totals of the unrounded figures are $442,930 and $57,070, which add to $500,000. Figure 1's total row prints the totals; its note says the rows are rounded.
+**Table 2 in the FR (Fri 4 Dec, TABLE1_INVESTIGATION revision 4):** printed by largest remainder so rows and columns add: 2037 shows $44,269 and $5,731; totals $442,930 and $57,070. **Rounding.** The rounded rows add to $442,929 and $57,071; the totals of the unrounded figures are $442,930 and $57,070, which add to $500,000. Figure 1's total row prints the totals; its note says the rows are rounded.
 
 **Against the "fee" basis (8h).** Only the five fund rows (2033-2037) move: each fund's own payout is $223 to $237 smaller (2033 $237, 2034 $234, 2035 $231, 2036 $227, 2037 $223 on the rounded rows) and the extra Treasuries cover the same amount more. The five bond rows (2038-2042) are the same on both bases. Cash dates (8h cash table) and the today's-rates figures ($46,566; $445,655; about $1.12 for each $1) do not move.
 
