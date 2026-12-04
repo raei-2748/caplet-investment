@@ -1,5 +1,17 @@
 # Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
 
+> **References (Fri 4 Dec, 15:50 Sydney), suggested for the FR's References page.** APA 7 9.34-9.35: a DOI if the work has
+> one, else its URL; 9.16: "Retrieved Month Day, Year, from" only for undated works designed to change. So the four undated
+> data sets (FRED EXTAUS, DGBAS construction cost indices, Shiller, the Treasury's daily par yield curve) are (n.d.) with
+> "Retrieved November 23, 2026, from"; the six fixed works carry no retrieval date: journal articles and the J.P. Morgan
+> assumption matrix take the year, the two fact sheets their printed date (2026, September 30). The Treasury entry is
+> "U.S. Department of the Treasury. (n.d.). *Daily Treasury par yield curve rates* [Data set]. Retrieved November 23, 2026,
+> from https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+> cited in text and in Table 3's note as "U.S. Department of the Treasury (n.d.)". J.P. Morgan is cited by its assumption
+> matrix (the 7.5%), not the press release, whose real title differs. URLs: IBTM fact sheet
+> https://www.ishares.com/us/literature/fact-sheet/ibtm-ishares-ibonds-dec-2032-term-treasury-etf-fund-fact-sheet-en-us.pdf;
+> VT https://fund-docs.vanguard.com/F3141.pdf; Shiller https://shillerdata.com/. Heading "References", bold, centred.
+
 > **Revision 6 (Fri 4 Dec, 14:05 Sydney): the accrued-interest row.** Caplet questioned "Accrued Interest Paid" as an
 > investment of type "Treasury Bond", rightly. In accounting the accrued interest paid when buying a bond between coupon
 > dates is debited to interest receivable, not to the investment (Investopedia, "Accrued Interest"; standard textbook entry),
