@@ -198,8 +198,10 @@ $10 per bond trade) and, on the five Treasury bonds, $1,109.44 of accrued intere
 
 **Two figures in Section 2's text change with it:**
 - "89.55% of our WInS portfolio was in US government debt" becomes **89.98%**;
-- "they accounted for 61.28% of our portfolio" becomes **61.32%**.
-Neither number appears anywhere else in the report. For the Treasury bonds alone the figure is 28.66% (it was 28.27%).
+- "they accounted for 61.28% of our portfolio" becomes **61.33%** ($183,975.85 / $300,000 = 61.3253%).
+Both are the group's dollars over $300,000, rounded once. The five rounded rows add to 61.32%, a rounding artefact, not the share. Checked: $269,936.60 / $300,000 = 89.9789%, so 89.98% stands. Neither number appears anywhere else in the report. For the Treasury bonds alone the figure is 28.65% ($85,960.75; it was 28.27%).
+
+*Corrected Fri 4 Dec, 11:50 Sydney: 61.32% was the sum of rounded rows; 61.33% is right (caught by the coordinator).*
 
 **If the team keeps separate rows instead.** The second-best form keeps the holdings at price paid and puts the rest in two
 rows that do not mix a cost with an asset:
