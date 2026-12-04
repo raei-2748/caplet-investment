@@ -185,3 +185,12 @@ and their quotes and figures are unchanged:
 7. Section 3's opening with Leibowitz.
 8. Oman.
 9. Monitoring sources.
+
+**As sent to Caplet** (the coordinator's two changes):
+- **Item 2:** "Admittedly, we had placed considerable faith in a single government. Yet spreading Laura's money across
+  other borrowers would not have made her payments any safer: every alternative is less dependable than the US
+  Treasury, and were it ever to stop paying, most of them would be in trouble too." No Elton citation, because Caplet
+  had rejected the yield framing.
+  - **Keel's caution:** the last clause, that most other borrowers would be in trouble too if the Treasury stopped
+    paying, is an unsourced prediction.
+- **Item 3:** "(BlackRock, 2026)" was added after the IBTM fee claim.
