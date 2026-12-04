@@ -87,3 +87,30 @@ not in the doc, and nothing in the doc was edited. Sources were checked the same
 - **Short of what:** the $57,070 is short of the $500,000 the ten payments need. It is almost all lost interest; the
   0.5% fund allowance is a small part.
 - **Rewrite:** offered in the thread.
+
+## Citation audit (Fri 4 Dec, after Caplet's message on where references sit)
+
+**The principle.** Caplet's rule is sound: cite a claim, or the evidence behind a decision, never our own action. One
+part of it doesn't hold: data and fund terms taken from a source still need a citation.
+- **What must be cited:** APA 8.1 asks writers to credit the sources whose ideas or data shaped the work. Wharton says
+  "Cite all sources".
+- **What needs no citation:** university guides on APA (Concordia, Boston College) exempt only "common knowledge", meaning
+  "generally accepted and observable facts" and the writer's own results.
+- **How that applies here:** the 6 Nov yield curve and an ETF's liquidation terms are neither common knowledge nor our
+  own results. So the citation stays. What changes is the place it goes: on the fact or the figure, not on what we did
+  with it.
+
+**Verdicts**
+1. **Viceira (2001):** keep. A finding that supports a decision.
+2. **BlackRock (2026):** keep, and reword so the source is the one making the claim.
+3. **Vanguard (2026):** drop it and its reference. It sits on our judgement, and the fund's name already says it is a
+   world fund. Put Bessembinder (2018) on the concentration claim instead.
+4. **Leibowitz (1986):** reword. Credit him with the standard, then say that we applied it.
+5. **U.S. Department of the Treasury:** keep, because it is the data set the analysis rests on. Its date should be
+   (n.d.), to match the reference list.
+6. **Oman (2018):** keep. A finding that supports a decision.
+7. **Federal Reserve and DGBAS:** reword so that each one names its own data series, not our monitoring.
+8. **Table notes:**
+   - Table 2 and Figure 1: drop "Source: Team calculations". An author's own analysis needs no source line.
+   - Table 3: keep J.P. Morgan and Shiller. Change "Treasury curve (6 November 2026)" to "U.S. Department of the
+     Treasury (n.d.)".
