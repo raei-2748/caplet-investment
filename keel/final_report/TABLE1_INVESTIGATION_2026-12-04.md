@@ -1,5 +1,14 @@
 # Table 1 (the portfolio table): investigation and recommended table, Fri 4 Dec 2026
 
+> **Revision 6 (Fri 4 Dec, 14:05 Sydney): the accrued-interest row.** Caplet questioned "Accrued Interest Paid" as an
+> investment of type "Treasury Bond", rightly. In accounting the accrued interest paid when buying a bond between coupon
+> dates is debited to interest receivable, not to the investment (Investopedia, "Accrued Interest"; standard textbook entry),
+> so it is not a Treasury bond and not part of the bond's cost (E*TRADE, Schwab). Fund schedules of investments put such
+> items after the investments ("Other Assets, Less Liabilities", then "Net Assets 100.0%", iShares Trust), and Wharton's
+> sample puts its own non-investment line, Cash, last with Ticker "N/A". So the row becomes
+> "N/A | Accrued interest receivable | Receivable | $1,109.44 | 0.4%", placed last, after Cash. Folding it into the bonds is
+> ruled out (it is not cost). Amounts and percentages are unchanged: $300,000.00 and 100.0%.
+
 > **Revision 5 (Fri 4 Dec, 13:45 Sydney).** Table 2's forced rounding (revision 4) is withdrawn: Caplet rejected misrounding a
 > row. At cents the rows add to $50,000.00 each but the columns add to $442,929.58 and $57,070.42, one cent from the
 > full-precision totals ($442,929.57, $57,070.43), so cents do not cure it and add precision a 2033-2042 projection does not
