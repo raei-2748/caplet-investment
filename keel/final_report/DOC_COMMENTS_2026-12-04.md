@@ -160,3 +160,13 @@ abstract is printed on the article's first page, so the page numbers are genuine
 - **Data sets** (Treasury, FRED, DGBAS, Shiller): no location needed.
 
 **Net length:** about +17 words for the four rewrites, plus Bessembinder's new sentence.
+
+**Rechecked against each claim (Fri 4 Dec, after Caplet rejected the Viceira quote)**
+- **Viceira: replaced.** The comparison with retired investors doesn't carry our point. Use instead:
+  > Viceira (2001) found that the more uncertain someone's earnings, the less they should hold in shares, and that
+  > earnings which tend to move with the stock market have "a further negative effect" (p. 433).
+
+  "Far fewer" is not supported by the abstract.
+- **Oman:** quote the building-cost clause too: "saddled with the high fixed costs that accompany building ownership".
+- **BlackRock, Bessembinder ("US" kept) and Leibowitz ("often", from "In many cases"):** fit as given.
+- **APA:** page, section or paragraph number is required with a quote and optional with a paraphrase.
