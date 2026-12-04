@@ -135,3 +135,28 @@ costs ($447, sensitivity audit 29 Nov).
 > Laura needs the money, and since its launch IBTM has trailed its index by less than its 0.07% fee (BlackRock, 2026).
 > We allow for each fund paying 0.5% less than its Treasuries; even at 0.75%, the ten payments would fall short by
 > about $600 in all, a quarter of one per cent of what the funds pay towards them.
+
+## Quotes and page numbers (Fri 4 Dec, Caplet asked; every quote read verbatim today)
+
+**APA's guidance** (apastyle.apa.org, "Quotations"): paraphrase by default. Quote for an exact definition, a
+memorable or succinct line, or exact wording you respond to.
+
+**The caveat on access:** Viceira, Bessembinder and Leibowitz were read in their published abstracts only. Each
+abstract is printed on the article's first page, so the page numbers are genuine.
+
+**Quotes:**
+- **Viceira (2001, p. 433):** "can actually reduce stockholdings below the level of retired investors". This also
+  fixes the draft's "steady wage" comparison.
+- **BlackRock (2026, Important Information section):** "do not seek to return any predetermined amount".
+- **Bessembinder (2018, p. 440):** "the best-performing 4% of listed companies explain the net gain for the entire US
+  stock market".
+- **Leibowitz (1986, p. 68):** "to assure fulfillment even under totally passive management—that is, no reinvestment".
+- **Oman (2018, "How We Got Here" section, para. 3):** "cutting programs and staff just to (literally) keep the lights
+  on".
+
+**Locations for the rest:**
+- **J.P. Morgan Asset Management (2026, p. 2):** row "AC World Equity", compound return for 2027 of 7.50, volatility
+  17.88.
+- **Data sets** (Treasury, FRED, DGBAS, Shiller): no location needed.
+
+**Net length:** about +17 words for the four rewrites, plus Bessembinder's new sentence.
